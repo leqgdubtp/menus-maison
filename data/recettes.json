@@ -1320,5 +1320,1208 @@
    "Répartir en boîtes : 2 parts par soir. Frigo pour les 4 premiers jours, congélateur pour la suite."
   ],
   "x": "Se garde 4 jours au frigo et 3 mois au congélateur. Réchauffer 3 min au micro-ondes ou à la casserole."
+ },
+ {
+  "id": "lasagnecookeo",
+  "n": "Lasagnes express au Cookeo (en morceaux)",
+  "a": "Cookeo",
+  "t": 15,
+  "tt": 25,
+  "b": 4,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "pates",
+   "boeuf"
+  ],
+  "type": "plat",
+  "i": [
+   "400|g|bœuf haché|V",
+   "1||oignon|L",
+   "400|g|tomates concassées (boîte)|E",
+   "250|g|lasagnes (feuilles cassées)|E",
+   "20|cl|crème fraîche|C",
+   "100|g|mozzarella râpée|C",
+   "1|c. à c.|origan|X"
+  ],
+  "e": [
+   "Mode Dorer : oignon et bœuf 5 min.",
+   "Ajouter tomates, origan, les feuilles cassées en morceaux et 50 cl d'eau. Mélanger pour bien les immerger.",
+   "Cuisson sous pression 6 min.",
+   "Ajouter la crème et la mozzarella, couvercle Crisp 5 min pour gratiner."
+  ],
+  "x": "Tout le goût des lasagnes sans montage ni four."
+ },
+ {
+  "id": "pateschevre",
+  "n": "Pâtes au chèvre, épinards et noix",
+  "a": "Plaque gaz",
+  "t": 5,
+  "tt": 15,
+  "b": 2,
+  "r": 0,
+  "w": 0,
+  "g": [
+   "pates",
+   "vege"
+  ],
+  "type": "plat",
+  "i": [
+   "250|g|penne|E",
+   "150|g|bûche de chèvre|C",
+   "150|g|pousses d'épinards|L",
+   "10|cl|crème liquide|C",
+   "30|g|cerneaux de noix|E",
+   "1||gousse d'ail|L"
+  ],
+  "e": [
+   "Cuire les penne.",
+   "Dans la sauteuse, faire tomber les épinards avec l'ail 2 min.",
+   "Ajouter la crème et la moitié du chèvre émietté, laisser fondre.",
+   "Mélanger avec les pâtes, finir avec le reste du chèvre et les noix."
+  ],
+  "x": "Un filet de miel sur le chèvre, c'est encore meilleur."
+ },
+ {
+  "id": "pateschou",
+  "n": "Orecchiette saucisse et brocoli",
+  "a": "Plaque gaz",
+  "t": 15,
+  "tt": 20,
+  "b": 3,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "pates",
+   "porc"
+  ],
+  "type": "plat",
+  "i": [
+   "300|g|orecchiette|E",
+   "3||saucisses de Toulouse|V",
+   "400|g|brocoli|L",
+   "2|gousses|ail|L",
+   "1|pincée|piment|X",
+   "40|g|parmesan|C"
+  ],
+  "e": [
+   "Cuire les orecchiette avec les bouquets de brocoli les 5 dernières minutes.",
+   "Dorer la chair des saucisses émiettée avec l'ail et le piment 6 min.",
+   "Égoutter, mélanger le tout avec un peu d'eau de cuisson et le parmesan."
+  ],
+  "x": "Un classique des Pouilles, très simple."
+ },
+ {
+  "id": "pastabox",
+  "n": "Pâtes thon, tomates et olives (puttanesca)",
+  "a": "Plaque gaz",
+  "t": 10,
+  "tt": 15,
+  "b": 3,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "pates",
+   "poisson"
+  ],
+  "type": "plat",
+  "i": [
+   "300|g|spaghetti|E",
+   "2|boîtes|thon au naturel|E",
+   "400|g|tomates concassées (boîte)|E",
+   "60|g|olives noires|E",
+   "1|c. à s.|câpres|E",
+   "2|gousses|ail|L"
+  ],
+  "e": [
+   "Cuire les spaghetti.",
+   "Faire revenir l'ail, ajouter tomates, olives, câpres, 8 min.",
+   "Ajouter le thon émietté hors du feu, mélanger avec les pâtes."
+  ],
+  "x": "Tout vient du placard : parfait pour un soir sans frais."
+ },
+ {
+  "id": "cacio",
+  "n": "Spaghetti ail, huile et piment (aglio e olio) au jambon cru",
+  "a": "Plaque gaz",
+  "t": 10,
+  "tt": 12,
+  "b": 2,
+  "r": 0,
+  "w": 0,
+  "g": [
+   "pates",
+   "porc"
+  ],
+  "type": "plat",
+  "i": [
+   "250|g|spaghetti|E",
+   "4|gousses|ail|L",
+   "4|c. à s.|huile d'olive|X",
+   "1|pincée|piment|X",
+   "4|tranches|jambon cru|V",
+   "1|bouquet|persil|L",
+   "40|g|parmesan|C"
+  ],
+  "e": [
+   "Cuire les spaghetti.",
+   "Faire dorer doucement l'ail émincé dans l'huile avec le piment.",
+   "Mélanger avec les pâtes et une louche d'eau de cuisson, persil, parmesan.",
+   "Servir avec le jambon cru en chiffonnade."
+  ],
+  "x": "Prêt en 12 minutes chrono."
+ },
+ {
+  "id": "macaroni",
+  "n": "Macaroni and cheese au Cookeo",
+  "a": "Cookeo",
+  "t": 10,
+  "tt": 15,
+  "b": 4,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "pates",
+   "vege"
+  ],
+  "type": "plat",
+  "i": [
+   "400|g|macaroni|E",
+   "30|cl|lait|C",
+   "150|g|cheddar râpé|C",
+   "50|g|emmental râpé|C",
+   "1|c. à c.|moutarde|X"
+  ],
+  "e": [
+   "Mettre les macaroni avec 60 cl d'eau et une pincée de sel. Cuisson sous pression 4 min.",
+   "Dépressuriser, ajouter lait, moutarde et fromages, mode Dorer 2 min en remuant.",
+   "Couvercle Crisp 4 min pour gratiner (facultatif)."
+  ],
+  "x": "Ajoutez des dés de jambon ou des lardons pour une version complète."
+ },
+ {
+  "id": "ravioles",
+  "n": "Ravioles du Dauphiné gratinées",
+  "a": "Four",
+  "t": 5,
+  "tt": 20,
+  "b": 2,
+  "r": 0,
+  "w": 0,
+  "g": [
+   "pates",
+   "vege"
+  ],
+  "type": "plat",
+  "i": [
+   "4|plaques|ravioles du Dauphiné|C",
+   "20|cl|crème fraîche|C",
+   "80|g|emmental râpé|C",
+   "1||salade verte|L"
+  ],
+  "e": [
+   "Préchauffer le four à 200 °C.",
+   "Disposer les ravioles en couches avec crème et fromage dans un plat.",
+   "Enfourner 12 min. Servir avec la salade."
+  ],
+  "x": "5 minutes de travail, et c'est un régal."
+ },
+ {
+  "id": "tortellini",
+  "n": "Tortellini, crème de champignons et jambon",
+  "a": "Plaque gaz",
+  "t": 10,
+  "tt": 12,
+  "b": 2,
+  "r": 0,
+  "w": 0,
+  "g": [
+   "pates",
+   "porc"
+  ],
+  "type": "plat",
+  "i": [
+   "500|g|tortellini frais|C",
+   "200|g|champignons de Paris|L",
+   "2|tranches|jambon blanc|V",
+   "15|cl|crème fraîche|C"
+  ],
+  "e": [
+   "Cuire les tortellini selon le paquet.",
+   "Faire revenir les champignons émincés 5 min, ajouter le jambon en lanières et la crème.",
+   "Mélanger avec les tortellini."
+  ],
+  "x": "Très rapide pour un soir chargé."
+ },
+ {
+  "id": "pouletpesto",
+  "n": "Pâtes au poulet, pesto rouge et mozzarella",
+  "a": "Plaque gaz",
+  "t": 15,
+  "tt": 18,
+  "b": 3,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "pates",
+   "volaille"
+  ],
+  "type": "plat",
+  "i": [
+   "300|g|fusilli|E",
+   "300|g|blancs de poulet|V",
+   "90|g|pesto rouge|E",
+   "150|g|tomates cerises|L",
+   "1||mozzarella|C"
+  ],
+  "e": [
+   "Cuire les fusilli.",
+   "Dorer le poulet en dés 6 min, ajouter les tomates cerises coupées 2 min.",
+   "Mélanger pâtes, poulet, pesto rouge, puis la mozzarella en dés."
+  ],
+  "x": "Se mange aussi froid en salade le surlendemain."
+ },
+ {
+  "id": "nouillessautees",
+  "n": "Nouilles sautées au poulet et légumes",
+  "a": "Plaque gaz",
+  "t": 20,
+  "tt": 20,
+  "b": 3,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "volaille"
+  ],
+  "type": "plat",
+  "i": [
+   "250|g|nouilles aux œufs|E",
+   "350|g|blancs de poulet|V",
+   "1||poivron|L",
+   "2||carottes|L",
+   "150|g|pousses de soja|L",
+   "3|c. à s.|sauce soja|X",
+   "1|c. à s.|sauce huître|E"
+  ],
+  "e": [
+   "Cuire les nouilles, les égoutter.",
+   "Saisir le poulet en lanières 4 min à feu vif.",
+   "Ajouter les légumes en julienne 4 min, puis le soja.",
+   "Ajouter nouilles et sauces, sauter 2 min."
+  ],
+  "x": "Le grand brûleur du piano gaz fait toute la différence."
+ },
+ {
+  "id": "pouletbasquaise",
+  "n": "Poulet basquaise et riz",
+  "a": "Cookeo",
+  "t": 15,
+  "tt": 30,
+  "b": 4,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "volaille"
+  ],
+  "type": "plat",
+  "i": [
+   "4||cuisses de poulet|V",
+   "2||poivrons|L",
+   "1||oignon|L",
+   "2|gousses|ail|L",
+   "400|g|tomates concassées (boîte)|E",
+   "1|c. à c.|piment d'Espelette|X",
+   "300|g|riz|E"
+  ],
+  "e": [
+   "Mode Dorer : dorer les cuisses 5 min, réserver.",
+   "Faire revenir oignon, poivrons et ail 3 min.",
+   "Remettre le poulet, ajouter tomates et piment. Cuisson sous pression 12 min.",
+   "Servir avec le riz."
+  ],
+  "x": "Encore meilleur réchauffé."
+ },
+ {
+  "id": "boulettes",
+  "n": "Boulettes de bœuf sauce tomate et spaghetti",
+  "a": "Cookeo",
+  "t": 20,
+  "tt": 30,
+  "b": 4,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "boeuf",
+   "pates"
+  ],
+  "type": "plat",
+  "i": [
+   "500|g|bœuf haché|V",
+   "1||œuf|C",
+   "40|g|chapelure|E",
+   "40|g|parmesan|C",
+   "700|g|coulis de tomate|E",
+   "1||oignon|L",
+   "400|g|spaghetti|E"
+  ],
+  "e": [
+   "Mélanger viande, œuf, chapelure, parmesan, sel, poivre. Former des boulettes.",
+   "Mode Dorer : dorer les boulettes, ajouter l'oignon.",
+   "Ajouter le coulis et 10 cl d'eau. Cuisson sous pression 6 min.",
+   "Servir sur les spaghetti."
+  ],
+  "x": "Les boulettes se congèlent crues : doublez la recette."
+ },
+ {
+  "id": "steakfrites",
+  "n": "Steak, frites à l'airfryer et salade",
+  "a": "Airfryer",
+  "t": 15,
+  "tt": 25,
+  "b": 2,
+  "r": 0,
+  "w": 0,
+  "g": [
+   "boeuf"
+  ],
+  "type": "plat",
+  "i": [
+   "2||steaks (faux-filet ou bavette)|V",
+   "600|g|pommes de terre|L",
+   "1||salade verte|L",
+   "1||échalote|L"
+  ],
+  "e": [
+   "Couper les frites, rincer, sécher, enrober d'1 c. à s. d'huile.",
+   "Airfryer 200 °C 22 min en secouant 3 fois.",
+   "Saisir les steaks 2 à 3 min par face à la poêle bien chaude.",
+   "Salade avec vinaigrette à l'échalote."
+  ],
+  "x": "Le plaisir simple du soir."
+ },
+ {
+  "id": "gesierscookeo",
+  "n": "Gésiers confits, pommes de terre sarladaises",
+  "a": "Airfryer",
+  "t": 10,
+  "tt": 25,
+  "b": 2,
+  "r": 0,
+  "w": 0,
+  "g": [
+   "gesier"
+  ],
+  "type": "plat",
+  "i": [
+   "300|g|gésiers de canard confits|V",
+   "700|g|pommes de terre|L",
+   "3|gousses|ail|L",
+   "1|bouquet|persil|L",
+   "1||salade verte|L"
+  ],
+  "e": [
+   "Couper les pommes de terre en dés, les enrober d'1 c. à s. de graisse des gésiers.",
+   "Airfryer 200 °C 20 min en secouant.",
+   "Dorer les gésiers émincés 5 min à la poêle, ajouter ail et persil hachés.",
+   "Mélanger avec les pommes de terre, servir avec la salade."
+  ],
+  "x": "Un vrai plat du Sud-Ouest, en 10 min de travail."
+ },
+ {
+  "id": "cotesporc",
+  "n": "Côtes de porc à la moutarde et haricots verts",
+  "a": "Plaque gaz",
+  "t": 15,
+  "tt": 20,
+  "b": 2,
+  "r": 0,
+  "w": 0,
+  "g": [
+   "porc"
+  ],
+  "type": "plat",
+  "i": [
+   "2||côtes de porc|V",
+   "2|c. à s.|moutarde à l'ancienne|X",
+   "15|cl|crème fraîche|C",
+   "400|g|haricots verts|S",
+   "1||échalote|L"
+  ],
+  "e": [
+   "Cuire les haricots verts 10 min à l'eau salée.",
+   "Dorer les côtes 4 min par face, réserver.",
+   "Faire fondre l'échalote, ajouter crème et moutarde, remettre les côtes 3 min.",
+   "Servir avec les haricots."
+  ],
+  "x": "Une sauce minute qui va avec tout."
+ },
+ {
+  "id": "tacos",
+  "n": "Tacos de bœuf épicé, salsa et guacamole",
+  "a": "Plaque gaz",
+  "t": 20,
+  "tt": 20,
+  "b": 2,
+  "r": 0,
+  "w": 0,
+  "g": [
+   "boeuf"
+  ],
+  "type": "plat",
+  "i": [
+   "300|g|bœuf haché|V",
+   "8||petites tortillas|E",
+   "1||avocat|L",
+   "2||tomates|L",
+   "1||oignon rouge|L",
+   "1||citron vert|L",
+   "1|c. à s.|épices mexicaines|X",
+   "100|g|cheddar râpé|C"
+  ],
+  "e": [
+   "Dorer la viande avec les épices 6 min.",
+   "Salsa : tomates, oignon rouge en petits dés, citron vert, sel.",
+   "Écraser l'avocat avec du citron.",
+   "Chauffer les tortillas et garnir."
+  ],
+  "x": "Chacun compose à table."
+ },
+ {
+  "id": "omelette",
+  "n": "Omelette pommes de terre, oignons et lardons",
+  "a": "Plaque gaz",
+  "t": 15,
+  "tt": 20,
+  "b": 2,
+  "r": 0,
+  "w": 0,
+  "g": [
+   "porc"
+  ],
+  "type": "plat",
+  "i": [
+   "5||œufs|C",
+   "2||pommes de terre|L",
+   "1||oignon|L",
+   "100|g|lardons|V",
+   "1||salade verte|L"
+  ],
+  "e": [
+   "Cuire les pommes de terre en dés 10 min à la poêle avec oignon et lardons.",
+   "Verser les œufs battus, cuire à couvert 5 min à feu doux.",
+   "Servir avec la salade."
+  ],
+  "x": "Façon tortilla espagnole, très économique."
+ },
+ {
+  "id": "croques",
+  "n": "Croque-monsieur à l'airfryer et salade",
+  "a": "Airfryer",
+  "t": 10,
+  "tt": 18,
+  "b": 2,
+  "r": 0,
+  "w": 0,
+  "g": [
+   "porc"
+  ],
+  "type": "plat",
+  "i": [
+   "8|tranches|pain de mie|B",
+   "4|tranches|jambon blanc|V",
+   "150|g|emmental râpé|C",
+   "10|cl|béchamel ou crème|C",
+   "1||salade verte|L"
+  ],
+  "e": [
+   "Monter les croques : pain, crème, jambon, fromage, pain, fromage dessus.",
+   "Airfryer 190 °C 7 min.",
+   "Servir avec la salade."
+  ],
+  "x": "Idéal avec une soupe en entrée."
+ },
+ {
+  "id": "pouletmiel",
+  "n": "Aiguillettes de poulet miel-soja, riz et brocolis",
+  "a": "Cookeo",
+  "t": 15,
+  "tt": 20,
+  "b": 3,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "volaille"
+  ],
+  "type": "plat",
+  "i": [
+   "500|g|aiguillettes de poulet|V",
+   "2|c. à s.|miel|X",
+   "4|c. à s.|sauce soja|X",
+   "1|morceau|gingembre frais|L",
+   "300|g|brocoli|L",
+   "250|g|riz basmati|E"
+  ],
+  "e": [
+   "Mode Dorer : dorer les aiguillettes 4 min avec le gingembre.",
+   "Ajouter miel, soja et 10 cl d'eau, puis le riz rincé avec 45 cl d'eau et les brocolis par-dessus.",
+   "Cuisson sous pression 6 min."
+  ],
+  "x": "Tout cuit en même temps dans la cuve."
+ },
+ {
+  "id": "chilivege",
+  "n": "Chili sin carne aux patates douces",
+  "a": "Cookeo",
+  "t": 15,
+  "tt": 25,
+  "b": 4,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "vege"
+  ],
+  "type": "plat",
+  "i": [
+   "2||patates douces|L",
+   "1|boîte|haricots rouges|E",
+   "400|g|tomates concassées (boîte)|E",
+   "150|g|maïs (boîte)|E",
+   "1||oignon|L",
+   "2|c. à c.|cumin|X",
+   "1|c. à c.|paprika fumé|X",
+   "300|g|riz|E"
+  ],
+  "e": [
+   "Mode Dorer : oignon et épices 2 min.",
+   "Ajouter patates douces en dés, haricots rincés, tomates, maïs et 15 cl d'eau.",
+   "Cuisson sous pression 8 min. Servir avec du riz."
+  ],
+  "x": "Une soirée végétarienne qui cale bien."
+ },
+ {
+  "id": "saucissesaf",
+  "n": "Saucisses, purée de patate douce et poêlée de légumes",
+  "a": "Airfryer",
+  "t": 15,
+  "tt": 25,
+  "b": 2,
+  "r": 0,
+  "w": 0,
+  "g": [
+   "porc"
+  ],
+  "type": "plat",
+  "i": [
+   "4||chipolatas|V",
+   "2||patates douces|L",
+   "1||courgette|L",
+   "1||poivron|L"
+  ],
+  "e": [
+   "Cuire les patates douces en dés au Cookeo sous pression 6 min, écraser avec un peu de beurre.",
+   "Airfryer 200 °C : chipolatas 12 min.",
+   "Poêler courgette et poivron en dés 8 min."
+  ],
+  "x": "Simple et coloré."
+ },
+ {
+  "id": "cabillaud",
+  "n": "Cabillaud en croûte de chorizo, riz et poireaux",
+  "a": "Airfryer",
+  "t": 15,
+  "tt": 20,
+  "b": 2,
+  "r": 0,
+  "w": 0,
+  "g": [
+   "poisson"
+  ],
+  "type": "plat",
+  "i": [
+   "2||dos de cabillaud|P",
+   "40|g|chorizo|V",
+   "30|g|chapelure|E",
+   "2||poireaux|L",
+   "150|g|riz|E",
+   "10|cl|crème fraîche|C"
+  ],
+  "e": [
+   "Lancer le riz. Émincer les poireaux et les fondre 10 min à la poêle avec la crème.",
+   "Mixer chorizo et chapelure, en couvrir le poisson.",
+   "Airfryer 190 °C 10 min."
+  ],
+  "x": "Le chorizo donne du goût sans effort."
+ },
+ {
+  "id": "couscous",
+  "n": "Couscous poulet et merguez",
+  "a": "Cookeo",
+  "t": 30,
+  "tt": 60,
+  "b": 4,
+  "r": 1,
+  "w": 1,
+  "g": [
+   "volaille"
+  ],
+  "type": "plat",
+  "i": [
+   "4||cuisses de poulet|V",
+   "4||merguez|V",
+   "3||carottes|L",
+   "2||courgettes|L",
+   "1||navet|L",
+   "1|boîte|pois chiches|E",
+   "2|c. à s.|épices à couscous (ras el hanout)|X",
+   "400|g|semoule|E"
+  ],
+  "e": [
+   "Mode Dorer : dorer le poulet avec les épices.",
+   "Ajouter légumes en gros morceaux, pois chiches et 1 L d'eau. Cuisson sous pression 15 min.",
+   "Cuire les merguez à l'airfryer 200 °C 10 min.",
+   "Préparer la semoule avec le bouillon de cuisson."
+  ],
+  "x": "Le bouillon restant fait une base de soupe."
+ },
+ {
+  "id": "raclette",
+  "n": "Raclette au four (sans appareil)",
+  "a": "Four",
+  "t": 15,
+  "tt": 40,
+  "b": 2,
+  "r": 0,
+  "w": 1,
+  "g": [
+   "porc"
+  ],
+  "type": "plat",
+  "i": [
+   "300|g|fromage à raclette|C",
+   "800|g|pommes de terre|L",
+   "200|g|charcuterie assortie|V",
+   "1|bocal|cornichons|E"
+  ],
+  "e": [
+   "Cuire les pommes de terre au Cookeo sous pression 10 min.",
+   "Couper en deux, poser une tranche de fromage dessus.",
+   "Four 220 °C 10 min, servir avec la charcuterie."
+  ],
+  "x": "Le goût de la raclette, sans sortir l'appareil."
+ },
+ {
+  "id": "parmentiercanard",
+  "n": "Parmentier de canard",
+  "a": "Four",
+  "t": 25,
+  "tt": 55,
+  "b": 4,
+  "r": 1,
+  "w": 1,
+  "g": [
+   "volaille"
+  ],
+  "type": "plat",
+  "i": [
+   "4||cuisses de canard confit|V",
+   "1|kg|pommes de terre|L",
+   "2||échalotes|L",
+   "20|cl|lait|C",
+   "30|g|beurre|C",
+   "40|g|chapelure|E"
+  ],
+  "e": [
+   "Cuire les pommes de terre au Cookeo sous pression 8 min, faire une purée.",
+   "Effilocher le canard, le faire revenir avec les échalotes dans un peu de graisse.",
+   "Plat : canard puis purée, chapelure dessus.",
+   "Four 200 °C 20 min."
+  ],
+  "x": "Le grand classique du dimanche."
+ },
+ {
+  "id": "roti",
+  "n": "Rôti de porc au Cookeo, pommes de terre fondantes",
+  "a": "Cookeo",
+  "t": 15,
+  "tt": 50,
+  "b": 4,
+  "r": 1,
+  "w": 1,
+  "g": [
+   "porc"
+  ],
+  "type": "plat",
+  "i": [
+   "1|kg|rôti de porc|V",
+   "800|g|pommes de terre grenaille|L",
+   "2||oignons|L",
+   "15|cl|vin blanc|E",
+   "2|branches|thym|L"
+  ],
+  "e": [
+   "Mode Dorer : dorer le rôti sur toutes les faces.",
+   "Ajouter oignons, vin blanc, thym, 15 cl d'eau. Cuisson sous pression 25 min.",
+   "Ajouter les pommes de terre, cuisson sous pression 10 min."
+  ],
+  "x": "Froid, il fait de bons sandwichs."
+ },
+ {
+  "id": "choucroute",
+  "n": "Choucroute garnie au Cookeo",
+  "a": "Cookeo",
+  "t": 15,
+  "tt": 45,
+  "b": 4,
+  "r": 1,
+  "w": 1,
+  "g": [
+   "porc"
+  ],
+  "type": "plat",
+  "i": [
+   "1|kg|choucroute crue|C",
+   "4||saucisses de Strasbourg|V",
+   "2||saucisses de Montbéliard|V",
+   "4|tranches|poitrine fumée|V",
+   "600|g|pommes de terre|L",
+   "25|cl|vin blanc|E",
+   "1|c. à c.|baies de genièvre|X"
+  ],
+  "e": [
+   "Rincer la choucroute.",
+   "Mode Dorer : dorer la poitrine.",
+   "Ajouter choucroute, genièvre, vin blanc, Montbéliard et pommes de terre. Cuisson sous pression 20 min.",
+   "Ajouter les Strasbourg 5 min avant la fin en mode Dorer."
+  ],
+  "x": "Un plat d'hiver qui se réchauffe parfaitement."
+ },
+ {
+  "id": "carbonnade",
+  "n": "Carbonade flamande",
+  "a": "Cookeo",
+  "t": 25,
+  "tt": 70,
+  "b": 4,
+  "r": 1,
+  "w": 1,
+  "g": [
+   "boeuf"
+  ],
+  "type": "plat",
+  "i": [
+   "1|kg|bœuf à braiser|V",
+   "3||oignons|L",
+   "33|cl|bière brune|E",
+   "2|tranches|pain d'épices|E",
+   "1|c. à s.|moutarde|X",
+   "1|c. à s.|cassonade|X",
+   "600|g|pommes de terre|L"
+  ],
+  "e": [
+   "Mode Dorer : saisir la viande en 2 fois, puis les oignons.",
+   "Ajouter bière, cassonade, pain d'épices tartiné de moutarde.",
+   "Cuisson sous pression 40 min.",
+   "Servir avec des frites à l'airfryer ou des pommes de terre vapeur."
+  ],
+  "x": "Doux et réconfortant."
+ },
+ {
+  "id": "gratindauph",
+  "n": "Gratin dauphinois et jambon à l'os",
+  "a": "Four",
+  "t": 20,
+  "tt": 75,
+  "b": 4,
+  "r": 1,
+  "w": 1,
+  "g": [
+   "porc"
+  ],
+  "type": "plat",
+  "i": [
+   "1,2|kg|pommes de terre|L",
+   "50|cl|crème liquide|C",
+   "25|cl|lait|C",
+   "2|gousses|ail|L",
+   "4|tranches|jambon à l'os|V",
+   "1||salade verte|L"
+  ],
+  "e": [
+   "Couper les pommes de terre en fines rondelles (robot Magimix).",
+   "Les cuire 10 min dans lait, crème, ail, sel, poivre.",
+   "Verser dans un plat beurré, four 170 °C 50 min.",
+   "Servir avec le jambon et la salade."
+  ],
+  "x": "Le robot fait les rondelles en 1 minute."
+ },
+ {
+  "id": "s-brocoli",
+  "n": "Velouté de brocoli au fromage frais",
+  "a": "Cookeo + blender",
+  "t": 15,
+  "tt": 26,
+  "b": 8,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "soupe"
+  ],
+  "type": "soupe",
+  "i": [
+   "1|kg|brocoli|L",
+   "2||pommes de terre|L",
+   "1||oignon|L",
+   "2||cubes de bouillon de légumes|X",
+   "150|g|fromage frais (type Saint Morêt)|C"
+  ],
+  "e": [
+   "Mode Dorer : oignon 2 min. Ajouter brocoli, pommes de terre, cubes et 1,3 L d'eau, puis le fromage frais après cuisson.",
+   "Cuisson sous pression 6 min.",
+   "Mixer au blender Magimix (en 2 fois). Saler, poivrer.",
+   "Répartir en boîtes : 2 parts par soir. Frigo pour les 4 premiers jours, congélateur pour la suite."
+  ],
+  "x": "Se garde 4 jours au frigo et 3 mois au congélateur."
+ },
+ {
+  "id": "s-tomate",
+  "n": "Soupe de tomates rôties et poivrons",
+  "a": "Cookeo + blender",
+  "t": 15,
+  "tt": 28,
+  "b": 8,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "soupe"
+  ],
+  "type": "soupe",
+  "i": [
+   "1,2|kg|tomates concassées (boîte)|E",
+   "2||poivrons rouges|L",
+   "2||oignons|L",
+   "3|gousses|ail|L",
+   "2||cubes de bouillon de légumes|X",
+   "20|cl|crème fraîche|C"
+  ],
+  "e": [
+   "Mode Dorer : oignons, ail et poivrons 5 min. Ajouter tomates, cubes et 80 cl d'eau.",
+   "Cuisson sous pression 8 min.",
+   "Mixer au blender Magimix (en 2 fois). Saler, poivrer.",
+   "Répartir en boîtes : 2 parts par soir. Frigo pour les 4 premiers jours, congélateur pour la suite."
+  ],
+  "x": "Se garde 4 jours au frigo et 3 mois au congélateur."
+ },
+ {
+  "id": "s-cresson",
+  "n": "Potage cresson et pommes de terre",
+  "a": "Cookeo + blender",
+  "t": 15,
+  "tt": 28,
+  "b": 8,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "soupe"
+  ],
+  "type": "soupe",
+  "i": [
+   "2|bottes|cresson|L",
+   "800|g|pommes de terre|L",
+   "1||oignon|L",
+   "2||cubes de bouillon de légumes|X",
+   "10|cl|crème fraîche|C"
+  ],
+  "e": [
+   "Mode Dorer : oignon 2 min. Ajouter pommes de terre, cubes et 1,4 L d'eau ; le cresson après la cuisson, 2 min en mode Dorer.",
+   "Cuisson sous pression 8 min.",
+   "Mixer au blender Magimix (en 2 fois). Saler, poivrer.",
+   "Répartir en boîtes : 2 parts par soir. Frigo pour les 4 premiers jours, congélateur pour la suite."
+  ],
+  "x": "Se garde 4 jours au frigo et 3 mois au congélateur."
+ },
+ {
+  "id": "s-topinambour",
+  "n": "Velouté de topinambours et noisettes",
+  "a": "Cookeo + blender",
+  "t": 15,
+  "tt": 30,
+  "b": 8,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "soupe"
+  ],
+  "type": "soupe",
+  "i": [
+   "1|kg|topinambours|L",
+   "2||pommes de terre|L",
+   "1||oignon|L",
+   "2||cubes de bouillon de volaille|X",
+   "20|cl|crème fraîche|C",
+   "40|g|noisettes|E"
+  ],
+  "e": [
+   "Mode Dorer : oignon 2 min. Ajouter topinambours et pommes de terre épluchés, cubes et 1,3 L d'eau. Noisettes concassées au service.",
+   "Cuisson sous pression 10 min.",
+   "Mixer au blender Magimix (en 2 fois). Saler, poivrer.",
+   "Répartir en boîtes : 2 parts par soir. Frigo pour les 4 premiers jours, congélateur pour la suite."
+  ],
+  "x": "Se garde 4 jours au frigo et 3 mois au congélateur."
+ },
+ {
+  "id": "s-harira",
+  "n": "Harira (soupe marocaine aux lentilles et pois chiches)",
+  "a": "Cookeo + blender",
+  "t": 15,
+  "tt": 35,
+  "b": 8,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "soupe"
+  ],
+  "type": "soupe",
+  "i": [
+   "150|g|lentilles vertes|E",
+   "1|boîte|pois chiches|E",
+   "400|g|tomates concassées (boîte)|E",
+   "2||oignons|L",
+   "1|bouquet|coriandre|L",
+   "2|c. à c.|ras el hanout|X",
+   "2||cubes de bouillon de légumes|X",
+   "60|g|vermicelles|E"
+  ],
+  "e": [
+   "Mode Dorer : oignons et épices 2 min. Ajouter lentilles, pois chiches, tomates, cubes et 1,6 L d'eau. Ne pas mixer : ajouter les vermicelles 5 min en mode Dorer à la fin, puis la coriandre.",
+   "Cuisson sous pression 15 min.",
+   "Mixer au blender Magimix (en 2 fois). Saler, poivrer.",
+   "Répartir en boîtes : 2 parts par soir. Frigo pour les 4 premiers jours, congélateur pour la suite."
+  ],
+  "x": "Se garde 4 jours au frigo et 3 mois au congélateur."
+ },
+ {
+  "id": "rizcantonais",
+  "n": "Riz cantonais au jambon et petits pois",
+  "a": "Plaque gaz",
+  "t": 15,
+  "tt": 20,
+  "b": 3,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "porc"
+  ],
+  "type": "plat",
+  "i": [
+   "300|g|riz (cuit la veille idéalement)|E",
+   "3||œufs|C",
+   "150|g|petits pois|S",
+   "4|tranches|jambon blanc|V",
+   "1||oignon|L",
+   "3|c. à s.|sauce soja|X"
+  ],
+  "e": [
+   "Cuire le riz s'il n'est pas déjà cuit, bien l'égoutter.",
+   "Brouiller les œufs dans le wok, réserver.",
+   "Sauter oignon, petits pois et jambon en dés 3 min.",
+   "Ajouter riz, œufs et soja, sauter 3 min à feu vif."
+  ],
+  "x": "Parfait pour finir un reste de riz."
+ },
+ {
+  "id": "pouletcurryrouge",
+  "n": "Curry rouge de poulet, lait de coco et légumes",
+  "a": "Cookeo",
+  "t": 15,
+  "tt": 22,
+  "b": 4,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "volaille"
+  ],
+  "type": "plat",
+  "i": [
+   "600|g|blancs de poulet|V",
+   "400|ml|lait de coco|E",
+   "2|c. à s.|pâte de curry rouge|E",
+   "1||poivron|L",
+   "200|g|haricots verts|S",
+   "300|g|riz jasmin|E"
+  ],
+  "e": [
+   "Mode Dorer : pâte de curry et poulet en dés 4 min.",
+   "Ajouter lait de coco, poivron, haricots verts. Cuisson sous pression 5 min.",
+   "Servir avec le riz cuit en parallèle."
+  ],
+  "x": "Dosez la pâte de curry : 1 c. à s. pour une version douce."
+ },
+ {
+  "id": "tartine",
+  "n": "Tartines gratinées savoyardes et salade",
+  "a": "Four",
+  "t": 10,
+  "tt": 20,
+  "b": 2,
+  "r": 0,
+  "w": 0,
+  "g": [
+   "porc"
+  ],
+  "type": "plat",
+  "i": [
+   "4|grandes tranches|pain de campagne|B",
+   "4|tranches|jambon cru|V",
+   "150|g|reblochon ou raclette|C",
+   "1||oignon|L",
+   "1||salade verte|L"
+  ],
+  "e": [
+   "Préchauffer le four à 210 °C.",
+   "Garnir le pain : oignon émincé, jambon, fromage.",
+   "Enfourner 10 min. Servir avec la salade."
+  ],
+  "x": "Tout le goût de la tartiflette en 20 min."
+ },
+ {
+  "id": "hachiscourge",
+  "n": "Gratin de courge, pommes de terre et chèvre",
+  "a": "Four",
+  "t": 15,
+  "tt": 45,
+  "b": 4,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "vege"
+  ],
+  "type": "plat",
+  "i": [
+   "800|g|courge butternut|L",
+   "500|g|pommes de terre|L",
+   "150|g|bûche de chèvre|C",
+   "20|cl|crème fraîche|C",
+   "1|c. à c.|thym|X"
+  ],
+  "e": [
+   "Cuire courge et pommes de terre en cubes au Cookeo sous pression 6 min.",
+   "Mettre dans un plat, crème, thym, chèvre en rondelles.",
+   "Four 200 °C 25 min."
+  ],
+  "x": "Un gratin végétarien qui se réchauffe très bien."
+ },
+ {
+  "id": "kefta",
+  "n": "Keftas de bœuf à l'airfryer, semoule et yaourt",
+  "a": "Airfryer",
+  "t": 20,
+  "tt": 25,
+  "b": 3,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "boeuf"
+  ],
+  "type": "plat",
+  "i": [
+   "500|g|bœuf haché|V",
+   "1||oignon|L",
+   "1|bouquet|coriandre|L",
+   "2|c. à c.|cumin|X",
+   "250|g|semoule|E",
+   "2||yaourts grecs|C",
+   "1||concombre|L"
+  ],
+  "e": [
+   "Mélanger viande, oignon râpé, coriandre, cumin, sel. Former des boudins.",
+   "Airfryer 200 °C 10 min.",
+   "Semoule : même volume d'eau bouillante salée, 5 min à couvert.",
+   "Sauce : yaourt, concombre râpé, sel."
+  ],
+  "x": "Les keftas se congèlent crues."
+ },
+ {
+  "id": "poeleechine",
+  "n": "Sauté de porc aux pommes et cidre, riz",
+  "a": "Cookeo",
+  "t": 15,
+  "tt": 25,
+  "b": 4,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "porc"
+  ],
+  "type": "plat",
+  "i": [
+   "700|g|sauté de porc|V",
+   "2||pommes|L",
+   "1||oignon|L",
+   "25|cl|cidre|E",
+   "10|cl|crème fraîche|C",
+   "300|g|riz|E"
+  ],
+  "e": [
+   "Mode Dorer : dorer le porc et l'oignon 5 min.",
+   "Ajouter les pommes en quartiers et le cidre. Cuisson sous pression 12 min.",
+   "Ajouter la crème. Servir avec le riz."
+  ],
+  "x": "Une recette normande toute douce."
+ },
+ {
+  "id": "quichesaumon",
+  "n": "Tarte poireaux et saumon",
+  "a": "Four",
+  "t": 15,
+  "tt": 45,
+  "b": 4,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "poisson"
+  ],
+  "type": "plat",
+  "i": [
+   "1||pâte brisée|C",
+   "3||poireaux|L",
+   "2||pavés de saumon|P",
+   "3||œufs|C",
+   "20|cl|crème fraîche|C"
+  ],
+  "e": [
+   "Préchauffer le four à 190 °C.",
+   "Fondre les poireaux émincés 10 min à la poêle.",
+   "Garnir la pâte : poireaux, saumon en dés, œufs battus avec la crème.",
+   "Enfourner 30 min."
+  ],
+  "x": "Froide, elle fait un très bon midi."
+ },
+ {
+  "id": "gesiersalade",
+  "n": "Gésiers et lentilles tièdes à la moutarde",
+  "a": "Cookeo",
+  "t": 10,
+  "tt": 20,
+  "b": 3,
+  "r": 1,
+  "w": 0,
+  "g": [
+   "gesier"
+  ],
+  "type": "plat",
+  "i": [
+   "250|g|gésiers de canard confits|V",
+   "250|g|lentilles vertes|E",
+   "1||carotte|L",
+   "1||échalote|L",
+   "1|c. à s.|moutarde|X",
+   "2|c. à s.|vinaigre|X"
+  ],
+  "e": [
+   "Lentilles et carotte en dés au Cookeo avec 60 cl d'eau, cuisson sous pression 10 min.",
+   "Dorer les gésiers émincés 5 min.",
+   "Vinaigrette moutarde-échalote, mélanger le tout tiède."
+  ],
+  "x": "Les lentilles se gardent très bien pour le surlendemain."
  }
 ]

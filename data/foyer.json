@@ -1,0 +1,38 @@
+{
+ "debut_cycle": "lundi",
+ "jour_drive": "lundi 17 h",
+ "magasin": "E.Leclerc Drive Ussel (19200)",
+ "personnes_soir": 2,
+ "personnes_midi_semaine": 1,
+ "personnes_midi_weekend": 2,
+ "max_pates_par_cycle": 5,
+ "desserts": [
+  {
+   "nom": "Danette au chocolat",
+   "unite": "pots",
+   "rayon": "C"
+  },
+  {
+   "nom": "Yaourts aux fruits",
+   "unite": "pots",
+   "rayon": "C"
+  },
+  {
+   "nom": "Clémentines",
+   "unite": "fruits",
+   "rayon": "L"
+  },
+  {
+   "nom": "Compotes en gourde",
+   "unite": "gourdes",
+   "rayon": "E"
+  }
+ ],
+ "exceptions": {
+  "2026-12-24|soir": "Réveillon de Noël",
+  "2026-12-25|midi": "Repas de Noël",
+  "2026-12-25|soir": "Restes de Noël",
+  "2026-12-31|soir": "Réveillon du Nouvel An",
+  "2027-01-01|midi": "Jour de l'An"
+ }
+}

@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-16T10:49",
+ "genere": "2026-12-16T16:18",
  "debut": "2027-01-04",
  "fin": "2027-01-17",
  "jours": [
@@ -114,12 +114,12 @@
     "id": "bolo",
     "parts": 3,
     "dessert": "Compotes en pot",
-    "soupe": "s-panais"
+    "soupe": "s-carottes"
    },
    "rappels": [
     "Midi : on cuisine, prévoyez 40 min.",
     "Cuisinez 3 parts : gardez-en une pour le déjeuner de lundi.",
-    "Préparez la soupe : Velouté de panais et pomme, 8 parts (Cookeo, 15 min de travail)."
+    "Préparez la soupe : Velouté de carottes, cumin et lait de coco, 8 parts (Cookeo, 15 min de travail)."
    ]
   },
   {
@@ -135,7 +135,7 @@
     "id": "pilons",
     "parts": 3,
     "dessert": "Yaourts aux fruits",
-    "soupe": "s-panais"
+    "soupe": "s-carottes"
    },
    "rappels": [
     "Midi : on cuisine, prévoyez 40 min.",
@@ -157,7 +157,7 @@
     "id": "gesiersalade",
     "parts": 3,
     "dessert": "Compotes en pot",
-    "soupe": "s-panais"
+    "soupe": "s-carottes"
    },
    "rappels": [
     "Cuisinez 3 parts : gardez-en une pour le déjeuner de mercredi."
@@ -177,7 +177,7 @@
     "id": "kefta",
     "parts": 3,
     "dessert": "Yaourts aux fruits",
-    "soupe": "s-panais"
+    "soupe": "s-carottes"
    },
    "rappels": [
     "Cuisinez 3 parts : gardez-en une pour le déjeuner de jeudi.",
@@ -444,7 +444,7 @@
   },
   "couscous": {
    "id": "couscous",
-   "n": "Couscous poulet et merguez",
+   "n": "Couscous poulet et chipolatas",
    "a": "Cookeo",
    "t": 30,
    "tt": 60,
@@ -457,7 +457,7 @@
    "type": "plat",
    "i": [
     "4||cuisses de poulet|V",
-    "4||merguez|V",
+    "6||chipolatas|V",
     "3||carottes|L",
     "2||courgettes|L",
     "1||navet|L",
@@ -468,7 +468,7 @@
    "e": [
     "Mode Dorer : dorer le poulet avec les épices.",
     "Ajouter légumes en gros morceaux, pois chiches et 1 L d'eau. Cuisson sous pression 15 min.",
-    "Cuire les merguez à l'airfryer 200 °C 10 min.",
+    "Cuire les chipolatas à l'airfryer 200 °C 10 min.",
     "Préparer la semoule avec le bouillon de cuisson."
    ],
    "x": "Le bouillon restant fait une base de soupe."
@@ -505,7 +505,7 @@
   },
   "dal": {
    "id": "dal",
-   "n": "Dal de lentilles corail et naans",
+   "n": "Dal de lentilles corail et riz basmati",
    "a": "Cookeo",
    "t": 10,
    "tt": 20,
@@ -521,13 +521,13 @@
     "1||oignon|L",
     "2|c. à c.|curcuma|X",
     "2|c. à c.|cumin|X",
-    "4||naans|B"
+    "250|g|riz basmati|E"
    ],
    "e": [
     "Mode Dorer : oignon et épices 2 min.",
     "Ajouter lentilles rincées, tomates, lait de coco et 40 cl d'eau.",
     "Cuisson sous pression 6 min.",
-    "Réchauffer les naans 3 min à l'airfryer à 180 °C."
+    "Cuire le riz basmati en parallèle."
    ],
    "x": "Très économique et se congèle bien.",
    "w": 0,
@@ -795,6 +795,35 @@
    ],
    "x": "Se garde 4 jours au frigo et 3 mois au congélateur. Réchauffer 3 min au micro-ondes ou à la casserole."
   },
+  "s-carottes": {
+   "id": "s-carottes",
+   "n": "Velouté de carottes, cumin et lait de coco",
+   "a": "Cookeo + blender",
+   "t": 15,
+   "tt": 30,
+   "b": 8,
+   "r": 1,
+   "w": 0,
+   "g": [
+    "soupe"
+   ],
+   "type": "soupe",
+   "i": [
+    "1,2|kg|carottes|L",
+    "1||oignon|L",
+    "1|morceau|gingembre frais|L",
+    "400|ml|lait de coco|E",
+    "2|c. à c.|cumin|X",
+    "2||cubes de bouillon de légumes|X"
+   ],
+   "e": [
+    "Mode Dorer : oignon, gingembre râpé et cumin 2 min. Ajouter carottes en rondelles, cubes et 1,2 L d'eau.",
+    "Cuisson sous pression 10 min.",
+    "Mixer au blender Magimix (en 2 fois) avec la crème s'il y en a. Saler, poivrer.",
+    "Répartir en boîtes : 2 parts par soir. Frigo pour les 4 premiers jours, congélateur pour la suite."
+   ],
+   "x": "Se garde 4 jours au frigo et 3 mois au congélateur. Réchauffer 3 min au micro-ondes ou à la casserole."
+  },
   "s-choufleur": {
    "id": "s-choufleur",
    "n": "Velouté de chou-fleur au curry",
@@ -851,34 +880,6 @@
     "Mode Dorer : légumes en petits dés 3 min. Ajouter tomates, haricots rincés, cubes et 1,6 L d'eau.",
     "Cuisson sous pression 6 min.",
     "Ajouter les petites pâtes, mode Dorer 8 min en remuant. Parmesan au service.",
-    "Répartir en boîtes : 2 parts par soir. Frigo pour les 4 premiers jours, congélateur pour la suite."
-   ],
-   "x": "Se garde 4 jours au frigo et 3 mois au congélateur. Réchauffer 3 min au micro-ondes ou à la casserole."
-  },
-  "s-panais": {
-   "id": "s-panais",
-   "n": "Velouté de panais et pomme",
-   "a": "Cookeo + blender",
-   "t": 15,
-   "tt": 30,
-   "b": 8,
-   "r": 1,
-   "w": 0,
-   "g": [
-    "soupe"
-   ],
-   "type": "soupe",
-   "i": [
-    "1|kg|panais|L",
-    "2||pommes|L",
-    "1||oignon|L",
-    "2||cubes de bouillon de légumes|X",
-    "20|cl|crème fraîche|C"
-   ],
-   "e": [
-    "Mode Dorer : oignon 2 min. Ajouter panais et pommes en morceaux, cubes et 1,3 L d'eau.",
-    "Cuisson sous pression 10 min.",
-    "Mixer au blender Magimix (en 2 fois) avec la crème s'il y en a. Saler, poivrer.",
     "Répartir en boîtes : 2 parts par soir. Frigo pour les 4 premiers jours, congélateur pour la suite."
    ],
    "x": "Se garde 4 jours au frigo et 3 mois au congélateur. Réchauffer 3 min au micro-ondes ou à la casserole."
@@ -963,6 +964,10 @@
       "quantite": "4"
      },
      {
+      "nom": "carottes",
+      "quantite": "1,25 kg"
+     },
+     {
       "nom": "champignons de Paris",
       "quantite": "425 g"
      },
@@ -995,6 +1000,10 @@
       "quantite": "3"
      },
      {
+      "nom": "gingembre frais",
+      "quantite": "1 morceau"
+     },
+     {
       "nom": "navet",
       "quantite": "1"
      },
@@ -1005,10 +1014,6 @@
      {
       "nom": "oignon rouge",
       "quantite": "3"
-     },
-     {
-      "nom": "panais",
-      "quantite": "1 kg"
      },
      {
       "nom": "patates douces",
@@ -1024,10 +1029,6 @@
      },
      {
       "nom": "poivrons",
-      "quantite": "2"
-     },
-     {
-      "nom": "pommes",
       "quantite": "2"
      },
      {
@@ -1069,6 +1070,10 @@
       "quantite": "200 g"
      },
      {
+      "nom": "chipolatas",
+      "quantite": "3"
+     },
+     {
       "nom": "cuisses de poulet",
       "quantite": "5"
      },
@@ -1083,10 +1088,6 @@
      {
       "nom": "lardons",
       "quantite": "100 g"
-     },
-     {
-      "nom": "merguez",
-      "quantite": "2"
      },
      {
       "nom": "pilons de poulet",
@@ -1138,7 +1139,7 @@
      },
      {
       "nom": "crème fraîche",
-      "quantite": "60 cl"
+      "quantite": "40 cl"
      },
      {
       "nom": "crème liquide",
@@ -1228,7 +1229,7 @@
      },
      {
       "nom": "lait de coco",
-      "quantite": "600 ml"
+      "quantite": "1000 ml"
      },
      {
       "nom": "lentilles corail",
@@ -1268,7 +1269,7 @@
      },
      {
       "nom": "riz basmati",
-      "quantite": "225 g"
+      "quantite": "410 g"
      },
      {
       "nom": "semoule",
@@ -1307,10 +1308,6 @@
     "code": "B",
     "articles": [
      {
-      "nom": "naans",
-      "quantite": "3"
-     },
-     {
       "nom": "pains à burger",
       "quantite": "2"
      }
@@ -1342,7 +1339,7 @@
      },
      {
       "nom": "cumin",
-      "quantite": "5 c. à c."
+      "quantite": "7 c. à c."
      },
      {
       "nom": "curcuma",
@@ -1415,6 +1412,12 @@
     ]
    }
   ],
-  "complement_quand": "2027-01-13"
+  "complement_quand": "2027-01-13",
+  "panier": {
+   "date": "2026-12-16",
+   "articles": 82,
+   "total": "180,94 €",
+   "note": "Panier Leclerc Drive Ussel rempli par Claude. Remplacements : velouté de panais -> velouté de carottes (panais introuvable), merguez -> chipolatas, naans -> riz basmati. Gingembre frais introuvable : gingembre en poudre."
+  }
  }
 }

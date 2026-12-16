@@ -13,10 +13,11 @@ FRAGILE = ['salade','mâche','frisée','basilic','persil','coriandre','aneth','a
 ENTIER = ['', 'boîte','boîtes','bouquet','tête','branches','gousses','tranches','pot','morceau','pincée']
 
 def args():
-    a = sys.argv[1:]; o = {'debut': a[0], 'prec': [], 'graine': None, 'eviter': [], 'imposer': {}}
+    a = sys.argv[1:]; o = {'debut': a[0], 'soupes': [], 'prec': [], 'graine': None, 'eviter': [], 'imposer': {}}
     i = 1
     while i < len(a):
         if a[i] == '--graine': o['graine'] = int(a[i+1]); i += 2
+        elif a[i] == '--soupes': o['soupes'] = a[i+1].split(','); i += 2
         elif a[i] == '--prec': o['prec'] = a[i+1].split(','); i += 2
         elif a[i] == '--eviter': o['eviter'] = a[i+1].split(','); i += 2
         elif a[i] == '--imposer': k, v = a[i+1].split('='); o['imposer'][k] = v; i += 2
@@ -78,6 +79,7 @@ def main():
     # (jour de cuisson, jours servis, jours servis depuis le congélateur, parts cuisinées)
     plan_soupes = [(0, [0, 1, 2, 3, 4], [3, 4], 10), (5, [5, 6, 7, 8], [], 8), (6, [9, 10, 11], [9, 10, 11], 6), (12, [12, 13], [], 8)]
     soupes = [r['id'] for r in R if r['type'] == 'soupe']; rnd.shuffle(soupes)
+    if o['soupes']: soupes = ['s-' + x if not x.startswith('s-') else x for x in o['soupes']]
     soupe_de = {}; cuisson_soupe = {}; decongeler = {}
     for n, (c, servis, congel, nb) in enumerate(plan_soupes):
         sp = soupes[n % len(soupes)]

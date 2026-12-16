@@ -494,7 +494,7 @@
  },
  {
   "id": "dal",
-  "n": "Dal de lentilles corail et naans",
+  "n": "Dal de lentilles corail et riz basmati",
   "a": "Cookeo",
   "t": 10,
   "tt": 20,
@@ -510,13 +510,13 @@
    "1||oignon|L",
    "2|c. à c.|curcuma|X",
    "2|c. à c.|cumin|X",
-   "4||naans|B"
+   "250|g|riz basmati|E"
   ],
   "e": [
    "Mode Dorer : oignon et épices 2 min.",
    "Ajouter lentilles rincées, tomates, lait de coco et 40 cl d'eau.",
    "Cuisson sous pression 6 min.",
-   "Réchauffer les naans 3 min à l'airfryer à 180 °C."
+   "Cuire le riz basmati en parallèle."
   ],
   "x": "Très économique et se congèle bien.",
   "w": 0,
@@ -1954,7 +1954,7 @@
  },
  {
   "id": "couscous",
-  "n": "Couscous poulet et merguez",
+  "n": "Couscous poulet et chipolatas",
   "a": "Cookeo",
   "t": 30,
   "tt": 60,
@@ -1967,7 +1967,7 @@
   "type": "plat",
   "i": [
    "4||cuisses de poulet|V",
-   "4||merguez|V",
+   "6||chipolatas|V",
    "3||carottes|L",
    "2||courgettes|L",
    "1||navet|L",
@@ -1978,7 +1978,7 @@
   "e": [
    "Mode Dorer : dorer le poulet avec les épices.",
    "Ajouter légumes en gros morceaux, pois chiches et 1 L d'eau. Cuisson sous pression 15 min.",
-   "Cuire les merguez à l'airfryer 200 °C 10 min.",
+   "Cuire les chipolatas à l'airfryer 200 °C 10 min.",
    "Préparer la semoule avec le bouillon de cuisson."
   ],
   "x": "Le bouillon restant fait une base de soupe."

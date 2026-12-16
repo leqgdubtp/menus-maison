@@ -28,11 +28,5 @@
    "rayon": "E"
   }
  ],
- "exceptions": {
-  "2026-12-24|soir": "Réveillon de Noël",
-  "2026-12-25|midi": "Repas de Noël",
-  "2026-12-25|soir": "Restes de Noël",
-  "2026-12-31|soir": "Réveillon du Nouvel An",
-  "2027-01-01|midi": "Jour de l'An"
- }
+ "exceptions": {}
 }

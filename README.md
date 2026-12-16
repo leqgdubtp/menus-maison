@@ -8,4 +8,4 @@ Application web statique (GitHub Pages) pour la cuisine : recette du jour, plann
 
 Générer un cycle de 14 jours (du lundi de retrait Drive au dimanche suivant) :
 
-    python3 outils/planifier.py 2026-12-21 --graine 14 [--prec idSamedi,idDimanche] [--eviter id,id] [--imposer 2026-12-22|soir=chili]
+    python3 outils/planifier.py 2027-01-04 --graine 22 [--prec idSamedi,idDimanche] [--eviter id,id] [--imposer 2026-12-22|soir=chili]

@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-16T10:43",
+ "genere": "2026-12-16T10:49",
  "debut": "2027-01-04",
  "fin": "2027-01-17",
  "jours": [
@@ -35,7 +35,7 @@
     "type": "recette",
     "id": "pouletbasquaise",
     "parts": 3,
-    "dessert": "Compotes en gourde",
+    "dessert": "Compotes en pot",
     "soupe": "s-choufleur"
    },
    "rappels": [
@@ -76,7 +76,7 @@
     "type": "recette",
     "id": "tortellini",
     "parts": 2,
-    "dessert": "Compotes en gourde",
+    "dessert": "Compotes en pot",
     "soupe": "s-choufleur"
    },
    "rappels": [
@@ -113,7 +113,7 @@
     "type": "recette",
     "id": "bolo",
     "parts": 3,
-    "dessert": "Compotes en gourde",
+    "dessert": "Compotes en pot",
     "soupe": "s-panais"
    },
    "rappels": [
@@ -156,7 +156,7 @@
     "type": "recette",
     "id": "gesiersalade",
     "parts": 3,
-    "dessert": "Compotes en gourde",
+    "dessert": "Compotes en pot",
     "soupe": "s-panais"
    },
    "rappels": [
@@ -197,7 +197,7 @@
     "type": "recette",
     "id": "chilivege",
     "parts": 3,
-    "dessert": "Compotes en gourde",
+    "dessert": "Compotes en pot",
     "soupe": "s-butternut"
    },
    "rappels": [
@@ -238,7 +238,7 @@
     "type": "recette",
     "id": "quiche",
     "parts": 2,
-    "dessert": "Compotes en gourde",
+    "dessert": "Compotes en pot",
     "soupe": "s-butternut"
    },
    "rappels": []
@@ -276,7 +276,7 @@
     "type": "recette",
     "id": "curry",
     "parts": 3,
-    "dessert": "Compotes en gourde",
+    "dessert": "Compotes en pot",
     "soupe": "s-minestrone"
    },
    "rappels": [
@@ -1199,8 +1199,8 @@
       "quantite": "30 g"
      },
      {
-      "nom": "Compotes en gourde (desserts)",
-      "quantite": "14 gourdes"
+      "nom": "Compotes en pot (desserts)",
+      "quantite": "14 pots"
      },
      {
       "nom": "concentré de tomate",

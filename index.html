@@ -110,6 +110,7 @@ function vToday(){
   var hm='<div class="box"><div class="lab">Midi</div>';
   if(m.type==='reste')hm+='<div class="big">Restes : '+esc(rec(m.id).n)+'</div><p class="mute">2 à 3 min au micro-ondes.</p>';
   else if(m.type==='recette'){hm+='<div class="big">'+esc(rec(m.id).n)+'</div>';tabs.push(['midi','Recette du midi']);}
+  else if(m.type==='reserve')hm+='<div class="big">Réserve : '+esc(noms(m.ids))+'</div><p class="mute">Part sortie du congélateur hier soir, 3 à 4 min au micro-ondes.</p>';
   else hm+='<div class="big">'+esc(m.note)+'</div>';
   if(m.dessert)hm+='<p>Dessert : '+esc(m.dessert)+'</p>';
   hm+='</div>';
@@ -118,6 +119,12 @@ function vToday(){
     if(s.soupe){var cuit=false;for(i=0;i<(j.rappels||[]).length;i++)if(j.rappels[i].indexOf(rec(s.soupe).n)>=0)cuit=true;
       hs+='<p class="big" style="font-size:22px">Entrée : '+esc(rec(s.soupe).n)+(cuit?' (à préparer aujourd\'hui)':' (à réchauffer)')+'</p>';tabs.push(['soupe','Soupe']);}
     hs+='<div class="big">'+esc(rec(s.id).n)+'</div>';tabs.push(['soir','Recette du soir']);
+    if(s.dessert)hs+='<p>Dessert : '+esc(s.dessert)+'</p>';
+  }else if(s.type==='rechauffe'||s.type==='reserve'){
+    if(s.soupe)hs+='<p class="big" style="font-size:22px">Entrée : '+esc(rec(s.soupe).n)+' (à réchauffer)</p>';
+    if(s.type==='rechauffe'){hs+='<div class="big">'+esc(rec(s.id).n)+'</div><p class="mute">Déjà cuisiné '+esc(lab(parse(s.de)).toLowerCase())+' : on réchauffe, rien à cuisiner.</p>';}
+    else hs+='<div class="big">Réserve du congélateur : '+esc(noms(s.ids))+'</div><p class="mute">Sorti du congélateur hier soir : on réchauffe.</p>';
+    if(s.soupe)tabs.push(['soupe','Soupe']);
     if(s.dessert)hs+='<p>Dessert : '+esc(s.dessert)+'</p>';
   }else hs+='<div class="big">'+esc(s.note)+'</div>';
   hs+='</div>';
@@ -131,6 +138,10 @@ function vToday(){
     else h+=recHTML(rec(s.id),s.parts,'Ce soir');
   }
   return h;}
+function noms(ids){var t=[];for(var i=0;i<ids.length;i++)t.push(rec(ids[i]).n);return t.join(' + ');}
+function slot(x){if(x.type==='reste')return 'Restes : '+esc(rec(x.id).n);if(x.type==='recette')return '<a href="#r-'+esc(x.id)+'">'+esc(rec(x.id).n)+'</a>';
+  if(x.type==='rechauffe')return '<span class="mute">Réchauffé :</span> <a href="#r-'+esc(x.id)+'">'+esc(rec(x.id).n)+'</a>';
+  if(x.type==='reserve')return '<span class="mute">Congélateur :</span> '+esc(noms(x.ids));return esc(x.note);}
 function soupeParts(id){var n=0;for(var i=0;i<M.jours.length;i++){var r=M.jours[i].rappels||[];for(var k=0;k<r.length;k++){var x=r[k].match(/, (\d+) parts \(/);if(x&&r[k].indexOf(rec(id).n)>=0)n=+x[1];}}return n||8;}
 
 function vPlanning(){
@@ -139,8 +150,8 @@ function vPlanning(){
   for(var w=0;w<2;w++){h+='<h3 style="margin-top:20px">Semaine '+(w+1)+'</h3><div class="days">';
     for(var i=w*7;i<w*7+7&&i<M.jours.length;i++){var j=M.jours[i],d=parse(j.date),m=j.midi,s=j.soir;
       h+='<div class="day'+(j.date===tk?' today':'')+'"><b>'+lab(d)+'</b>';
-      h+='<div class="slot"><small>Midi</small>'+(m.type==='reste'?'Restes : '+esc(rec(m.id).n):m.type==='recette'?'<a href="#r-'+esc(m.id)+'">'+esc(rec(m.id).n)+'</a>':esc(m.note))+'</div>';
-      h+='<div class="slot s"><small>Soir'+(s.parts>2?' · '+s.parts+' parts':'')+'</small>'+(s.soupe?esc(rec(s.soupe).n)+'<br>':'')+(s.type==='recette'?'<a href="#r-'+esc(s.id)+'">'+esc(rec(s.id).n)+'</a>':esc(s.note))+'</div></div>';}
+      h+='<div class="slot"><small>Midi</small>'+slot(m)+'</div>';
+      h+='<div class="slot s"><small>Soir'+(s.parts>2?' · '+s.parts+' parts':'')+'</small>'+(s.soupe?esc(rec(s.soupe).n)+'<br>':'')+slot(s)+'</div></div>';}
     h+='</div>';}
   return h;}
 

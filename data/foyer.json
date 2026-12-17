@@ -5,7 +5,7 @@
  "personnes_soir": 2,
  "personnes_midi_semaine": 1,
  "personnes_midi_weekend": 2,
- "max_pates_par_cycle": 4,
+ "max_pates_par_cycle": 3,
  "desserts": [
   {
    "nom": "Danette au chocolat",

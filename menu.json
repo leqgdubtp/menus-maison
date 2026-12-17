@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-16T16:18",
+ "genere": "2026-12-17T13:10",
  "debut": "2027-01-04",
  "fin": "2027-01-17",
  "jours": [
@@ -7,19 +7,19 @@
    "date": "2027-01-04",
    "midi": {
     "type": "libre",
-    "note": "Une boîte du congélateur ou les restes du frigo",
+    "note": "Restes du frigo ou une part de la réserve du congélateur",
     "personnes": 1,
     "dessert": "Danette au chocolat"
    },
    "soir": {
     "type": "recette",
     "id": "dal",
-    "parts": 3,
+    "parts": 6,
     "dessert": "Yaourts aux fruits",
     "soupe": "s-choufleur"
    },
    "rappels": [
-    "Cuisinez 3 parts : gardez-en une pour le déjeuner de mercredi.",
+    "Cuisinez 6 parts : 2 pour ce soir, 2 pour jeudi soir (au frigo), 1 pour votre déjeuner de mercredi, 1 au congélateur (réserve).",
     "Préparez la soupe : Velouté de chou-fleur au curry, 10 parts (Cookeo, 15 min de travail). Congelez tout de suite 2 boîtes de 2 parts pour jeudi et vendredi."
    ]
   },
@@ -27,19 +27,19 @@
    "date": "2027-01-05",
    "midi": {
     "type": "libre",
-    "note": "Une boîte du congélateur ou les restes du frigo",
+    "note": "Restes du frigo ou une part de la réserve du congélateur",
     "personnes": 1,
     "dessert": "Clémentines"
    },
    "soir": {
     "type": "recette",
     "id": "pouletbasquaise",
-    "parts": 3,
+    "parts": 6,
     "dessert": "Compotes en pot",
     "soupe": "s-choufleur"
    },
    "rappels": [
-    "Cuisinez 3 parts : gardez-en une pour le déjeuner de jeudi."
+    "Cuisinez 6 parts : 2 pour ce soir, 2 pour vendredi soir (au frigo), 1 pour votre déjeuner de jeudi, 1 au congélateur (réserve)."
    ]
   },
   {
@@ -53,13 +53,13 @@
    },
    "soir": {
     "type": "recette",
-    "id": "risotto",
-    "parts": 3,
+    "id": "poeleechine",
+    "parts": 4,
     "dessert": "Yaourts aux fruits",
     "soupe": "s-choufleur"
    },
    "rappels": [
-    "Cuisinez 3 parts : gardez-en une pour le déjeuner de vendredi.",
+    "Cuisinez 4 parts : 2 pour ce soir, 1 pour votre déjeuner de vendredi, 1 au congélateur (réserve).",
     "Ce soir, passez une boîte de soupe (2 parts) du congélateur au frigo pour demain."
    ]
   },
@@ -73,9 +73,9 @@
     "dessert": "Clémentines"
    },
    "soir": {
-    "type": "recette",
-    "id": "tortellini",
-    "parts": 2,
+    "type": "rechauffe",
+    "id": "dal",
+    "de": "2027-01-04",
     "dessert": "Compotes en pot",
     "soupe": "s-choufleur"
    },
@@ -87,15 +87,15 @@
    "date": "2027-01-08",
    "midi": {
     "type": "reste",
-    "id": "risotto",
+    "id": "poeleechine",
     "de": "2027-01-06",
     "personnes": 1,
     "dessert": "Danette au chocolat"
    },
    "soir": {
-    "type": "recette",
-    "id": "saumonaf",
-    "parts": 2,
+    "type": "rechauffe",
+    "id": "pouletbasquaise",
+    "de": "2027-01-05",
     "dessert": "Yaourts aux fruits",
     "soupe": "s-choufleur"
    },
@@ -105,20 +105,20 @@
    "date": "2027-01-09",
    "midi": {
     "type": "recette",
-    "id": "raclette",
+    "id": "potaufeu",
     "personnes": 2,
     "dessert": "Clémentines"
    },
    "soir": {
     "type": "recette",
-    "id": "bolo",
-    "parts": 3,
+    "id": "macaroni",
+    "parts": 4,
     "dessert": "Compotes en pot",
     "soupe": "s-carottes"
    },
    "rappels": [
-    "Midi : on cuisine, prévoyez 40 min.",
-    "Cuisinez 3 parts : gardez-en une pour le déjeuner de lundi.",
+    "Midi : on cuisine, prévoyez 70 min.",
+    "Cuisinez 4 parts : 2 pour ce soir, 1 pour votre déjeuner de lundi, 1 au congélateur (réserve).",
     "Préparez la soupe : Velouté de carottes, cumin et lait de coco, 8 parts (Cookeo, 15 min de travail)."
    ]
   },
@@ -126,20 +126,20 @@
    "date": "2027-01-10",
    "midi": {
     "type": "recette",
-    "id": "burgers",
+    "id": "lasagnes",
     "personnes": 2,
     "dessert": "Danette au chocolat"
    },
    "soir": {
     "type": "recette",
     "id": "pilons",
-    "parts": 3,
+    "parts": 4,
     "dessert": "Yaourts aux fruits",
     "soupe": "s-carottes"
    },
    "rappels": [
-    "Midi : on cuisine, prévoyez 40 min.",
-    "Cuisinez 3 parts : gardez-en une pour le déjeuner de mardi.",
+    "Midi : on cuisine, prévoyez 75 min.",
+    "Cuisinez 4 parts : 2 pour ce soir, 1 pour votre déjeuner de mardi, 1 au congélateur (réserve).",
     "Préparez la soupe : Velouté de butternut, 6 parts (Cookeo, 15 min de travail). Mettez-la au congélateur en boîtes de 2 parts : elle sert de mercredi à vendredi prochain."
    ]
   },
@@ -147,20 +147,20 @@
    "date": "2027-01-11",
    "midi": {
     "type": "reste",
-    "id": "bolo",
+    "id": "macaroni",
     "de": "2027-01-09",
     "personnes": 1,
     "dessert": "Clémentines"
    },
    "soir": {
     "type": "recette",
-    "id": "gesiersalade",
-    "parts": 3,
+    "id": "arrab",
+    "parts": 6,
     "dessert": "Compotes en pot",
     "soupe": "s-carottes"
    },
    "rappels": [
-    "Cuisinez 3 parts : gardez-en une pour le déjeuner de mercredi."
+    "Cuisinez 6 parts : 2 pour ce soir, 2 pour jeudi soir (au frigo), 1 pour votre déjeuner de mercredi, 1 au congélateur (réserve)."
    ]
   },
   {
@@ -174,13 +174,14 @@
    },
    "soir": {
     "type": "recette",
-    "id": "kefta",
-    "parts": 3,
+    "id": "hachiscourge",
+    "parts": 6,
     "dessert": "Yaourts aux fruits",
     "soupe": "s-carottes"
    },
    "rappels": [
-    "Cuisinez 3 parts : gardez-en une pour le déjeuner de jeudi.",
+    "Cuisinez 6 parts : 2 pour ce soir, 2 pour vendredi soir (au frigo), 1 pour votre déjeuner de jeudi, 1 au congélateur (réserve).",
+    "Ce soir, sortez du congélateur 1 part de Dal de lentilles corail et riz basmati et 1 part de Poulet basquaise et riz pour le dîner de demain.",
     "Ce soir, passez une boîte de soupe (2 parts) du congélateur au frigo pour demain."
    ]
   },
@@ -188,20 +189,21 @@
    "date": "2027-01-13",
    "midi": {
     "type": "reste",
-    "id": "gesiersalade",
+    "id": "arrab",
     "de": "2027-01-11",
     "personnes": 1,
     "dessert": "Clémentines"
    },
    "soir": {
-    "type": "recette",
-    "id": "chilivege",
-    "parts": 3,
+    "type": "reserve",
+    "ids": [
+     "dal",
+     "pouletbasquaise"
+    ],
     "dessert": "Compotes en pot",
     "soupe": "s-butternut"
    },
    "rappels": [
-    "Cuisinez 3 parts : gardez-en une pour le déjeuner de vendredi.",
     "Ce soir, passez une boîte de soupe (2 parts) du congélateur au frigo pour demain."
    ]
   },
@@ -209,35 +211,37 @@
    "date": "2027-01-14",
    "midi": {
     "type": "reste",
-    "id": "kefta",
+    "id": "hachiscourge",
     "de": "2027-01-12",
     "personnes": 1,
     "dessert": "Danette au chocolat"
    },
    "soir": {
-    "type": "recette",
-    "id": "pastabox",
-    "parts": 2,
+    "type": "rechauffe",
+    "id": "arrab",
+    "de": "2027-01-11",
     "dessert": "Yaourts aux fruits",
     "soupe": "s-butternut"
    },
    "rappels": [
+    "Ce soir, sortez du congélateur 1 part de Sauté de porc aux pommes et cidre, riz pour votre déjeuner de demain.",
     "Ce soir, passez une boîte de soupe (2 parts) du congélateur au frigo pour demain."
    ]
   },
   {
    "date": "2027-01-15",
    "midi": {
-    "type": "reste",
-    "id": "chilivege",
-    "de": "2027-01-13",
+    "type": "reserve",
+    "ids": [
+     "poeleechine"
+    ],
     "personnes": 1,
     "dessert": "Clémentines"
    },
    "soir": {
-    "type": "recette",
-    "id": "quiche",
-    "parts": 2,
+    "type": "rechauffe",
+    "id": "hachiscourge",
+    "de": "2027-01-12",
     "dessert": "Compotes en pot",
     "soupe": "s-butternut"
    },
@@ -247,20 +251,20 @@
    "date": "2027-01-16",
    "midi": {
     "type": "recette",
-    "id": "couscous",
+    "id": "pizza",
     "personnes": 2,
     "dessert": "Danette au chocolat"
    },
    "soir": {
     "type": "recette",
-    "id": "boulettes",
-    "parts": 3,
+    "id": "gratinpates",
+    "parts": 4,
     "dessert": "Yaourts aux fruits",
     "soupe": "s-minestrone"
    },
    "rappels": [
-    "Midi : on cuisine, prévoyez 60 min.",
-    "Cuisinez 3 parts : gardez-en une pour le déjeuner de lundi.",
+    "Midi : on cuisine, prévoyez 90 min.",
+    "Cuisinez 4 parts : 2 pour ce soir, 1 pour votre déjeuner de lundi, 1 au congélateur (réserve).",
     "Préparez la soupe : Minestrone aux petites pâtes, 8 parts (Cookeo, 15 min de travail). Congelez les 4 parts en trop : réserve pour un midi."
    ]
   },
@@ -268,238 +272,52 @@
    "date": "2027-01-17",
    "midi": {
     "type": "recette",
-    "id": "choucroute",
+    "id": "hachis",
     "personnes": 2,
     "dessert": "Clémentines"
    },
    "soir": {
     "type": "recette",
-    "id": "curry",
-    "parts": 3,
+    "id": "nouillessautees",
+    "parts": 4,
     "dessert": "Compotes en pot",
     "soupe": "s-minestrone"
    },
    "rappels": [
-    "Midi : on cuisine, prévoyez 45 min.",
-    "Cuisinez 3 parts : gardez-en une pour le déjeuner de mardi."
+    "Midi : on cuisine, prévoyez 55 min.",
+    "Cuisinez 4 parts : 2 pour ce soir, 1 pour votre déjeuner de mardi, 1 au congélateur (réserve)."
    ]
   }
  ],
  "recettes": {
-  "bolo": {
-   "id": "bolo",
-   "n": "Spaghetti bolognaise au Cookeo",
-   "a": "Cookeo",
-   "t": 15,
-   "tt": 25,
-   "b": 4,
-   "r": 1,
-   "g": [
-    "pates",
-    "boeuf"
-   ],
-   "i": [
-    "500|g|bœuf haché 5 %|V",
-    "1||oignon|L",
-    "1||carotte|L",
-    "2|gousses|ail|L",
-    "800|g|tomates concassées (boîte)|E",
-    "2|c. à s.|concentré de tomate|E",
-    "500|g|spaghetti|E",
-    "60|g|parmesan|C",
-    "1|c. à c.|herbes de Provence|X",
-    "2|c. à s.|huile d'olive|X"
-   ],
-   "e": [
-    "Mode Dorer : faire revenir l'oignon, la carotte râpée et l'ail émincés dans l'huile 3 min.",
-    "Ajouter le bœuf et le dorer 4 min en l'émiettant.",
-    "Ajouter tomates, concentré, herbes, sel, poivre et 10 cl d'eau. Cuisson sous pression 8 min.",
-    "Pendant ce temps, cuire les spaghetti à l'eau bouillante salée (piano gaz).",
-    "Servir avec le parmesan râpé. Mettre une part de sauce + pâtes de côté pour le surlendemain."
-   ],
-   "x": "La sauce se congèle très bien : doublez-la et gardez une boîte pour un soir sans courses.",
-   "w": 0,
-   "type": "plat"
-  },
-  "boulettes": {
-   "id": "boulettes",
-   "n": "Boulettes de bœuf sauce tomate et spaghetti",
-   "a": "Cookeo",
+  "arrab": {
+   "id": "arrab",
+   "n": "Penne arrabbiata aux saucisses",
+   "a": "Plaque gaz",
    "t": 20,
-   "tt": 30,
-   "b": 4,
-   "r": 1,
-   "w": 0,
-   "g": [
-    "boeuf",
-    "pates"
-   ],
-   "type": "plat",
-   "i": [
-    "500|g|bœuf haché|V",
-    "1||œuf|C",
-    "40|g|chapelure|E",
-    "40|g|parmesan|C",
-    "700|g|coulis de tomate|E",
-    "1||oignon|L",
-    "400|g|spaghetti|E"
-   ],
-   "e": [
-    "Mélanger viande, œuf, chapelure, parmesan, sel, poivre. Former des boulettes.",
-    "Mode Dorer : dorer les boulettes, ajouter l'oignon.",
-    "Ajouter le coulis et 10 cl d'eau. Cuisson sous pression 6 min.",
-    "Servir sur les spaghetti."
-   ],
-   "x": "Les boulettes se congèlent crues : doublez la recette."
-  },
-  "burgers": {
-   "id": "burgers",
-   "n": "Burgers maison et frites à l'airfryer",
-   "a": "Airfryer",
-   "t": 25,
-   "tt": 40,
-   "b": 2,
-   "w": 1,
-   "r": 0,
-   "g": [
-    "boeuf"
-   ],
-   "i": [
-    "2||steaks hachés 15 %|V",
-    "2||pains à burger|B",
-    "2|tranches|cheddar|C",
-    "1||tomate|L",
-    "1||oignon rouge|L",
-    "1||salade verte|L",
-    "600|g|pommes de terre|L"
-   ],
-   "e": [
-    "Couper les frites, les rincer, sécher, enrober d'1 c. à s. d'huile.",
-    "Airfryer 200 °C 22 min en secouant 3 fois.",
-    "Cuire les steaks à la poêle, cheddar dessus en fin de cuisson.",
-    "Toaster les pains et monter les burgers."
-   ],
-   "x": "Sauce maison : mayonnaise, ketchup, cornichons hachés, paprika.",
-   "type": "plat"
-  },
-  "chilivege": {
-   "id": "chilivege",
-   "n": "Chili sin carne aux patates douces",
-   "a": "Cookeo",
-   "t": 15,
-   "tt": 25,
-   "b": 4,
-   "r": 1,
-   "w": 0,
-   "g": [
-    "vege"
-   ],
-   "type": "plat",
-   "i": [
-    "2||patates douces|L",
-    "1|boîte|haricots rouges|E",
-    "400|g|tomates concassées (boîte)|E",
-    "150|g|maïs (boîte)|E",
-    "1||oignon|L",
-    "2|c. à c.|cumin|X",
-    "1|c. à c.|paprika fumé|X",
-    "300|g|riz|E"
-   ],
-   "e": [
-    "Mode Dorer : oignon et épices 2 min.",
-    "Ajouter patates douces en dés, haricots rincés, tomates, maïs et 15 cl d'eau.",
-    "Cuisson sous pression 8 min. Servir avec du riz."
-   ],
-   "x": "Une soirée végétarienne qui cale bien."
-  },
-  "choucroute": {
-   "id": "choucroute",
-   "n": "Choucroute garnie au Cookeo",
-   "a": "Cookeo",
-   "t": 15,
-   "tt": 45,
-   "b": 4,
-   "r": 1,
-   "w": 1,
-   "g": [
-    "porc"
-   ],
-   "type": "plat",
-   "i": [
-    "1|kg|choucroute crue|C",
-    "4||saucisses de Strasbourg|V",
-    "2||saucisses de Montbéliard|V",
-    "4|tranches|poitrine fumée|V",
-    "600|g|pommes de terre|L",
-    "25|cl|vin blanc|E",
-    "1|c. à c.|baies de genièvre|X"
-   ],
-   "e": [
-    "Rincer la choucroute.",
-    "Mode Dorer : dorer la poitrine.",
-    "Ajouter choucroute, genièvre, vin blanc, Montbéliard et pommes de terre. Cuisson sous pression 20 min.",
-    "Ajouter les Strasbourg 5 min avant la fin en mode Dorer."
-   ],
-   "x": "Un plat d'hiver qui se réchauffe parfaitement."
-  },
-  "couscous": {
-   "id": "couscous",
-   "n": "Couscous poulet et chipolatas",
-   "a": "Cookeo",
-   "t": 30,
-   "tt": 60,
-   "b": 4,
-   "r": 1,
-   "w": 1,
-   "g": [
-    "volaille"
-   ],
-   "type": "plat",
-   "i": [
-    "4||cuisses de poulet|V",
-    "6||chipolatas|V",
-    "3||carottes|L",
-    "2||courgettes|L",
-    "1||navet|L",
-    "1|boîte|pois chiches|E",
-    "2|c. à s.|épices à couscous (ras el hanout)|X",
-    "400|g|semoule|E"
-   ],
-   "e": [
-    "Mode Dorer : dorer le poulet avec les épices.",
-    "Ajouter légumes en gros morceaux, pois chiches et 1 L d'eau. Cuisson sous pression 15 min.",
-    "Cuire les chipolatas à l'airfryer 200 °C 10 min.",
-    "Préparer la semoule avec le bouillon de cuisson."
-   ],
-   "x": "Le bouillon restant fait une base de soupe."
-  },
-  "curry": {
-   "id": "curry",
-   "n": "Curry de pois chiches, épinards et lait de coco",
-   "a": "Cookeo",
-   "t": 10,
    "tt": 20,
    "b": 4,
    "r": 1,
    "g": [
-    "vege"
+    "pates",
+    "porc"
    ],
    "i": [
-    "2|boîtes|pois chiches|E",
-    "400|ml|lait de coco|E",
-    "400|g|tomates concassées (boîte)|E",
-    "200|g|épinards hachés|S",
-    "1||oignon|L",
-    "2|c. à s.|curry en poudre|X",
-    "300|g|riz basmati|E"
+    "4||saucisses de Toulouse|V",
+    "400|g|penne|E",
+    "800|g|tomates concassées (boîte)|E",
+    "3|gousses|ail|L",
+    "1|c. à c.|piment d'Espelette|X",
+    "1|bouquet|basilic|L",
+    "60|g|parmesan|C"
    ],
    "e": [
-    "Mode Dorer : oignon émincé et curry 2 min.",
-    "Ajouter pois chiches égouttés, tomates, lait de coco et épinards surgelés.",
-    "Cuisson sous pression 6 min.",
-    "Servir avec le riz cuit en parallèle."
+    "Retirer la peau des saucisses et faire dorer la chair émiettée dans une sauteuse 5 min.",
+    "Ajouter l'ail émincé et le piment 1 min, puis les tomates. Laisser mijoter 12 min.",
+    "Cuire les penne en parallèle.",
+    "Mélanger pâtes et sauce, ajouter basilic et parmesan."
    ],
-   "x": "Un trait de citron vert et une cuillère de yaourt au service.",
+   "x": "Dosez le piment selon vos goûts, il se rajoute à table.",
    "w": 0,
    "type": "plat"
   },
@@ -533,92 +351,184 @@
    "w": 0,
    "type": "plat"
   },
-  "gesiersalade": {
-   "id": "gesiersalade",
-   "n": "Gésiers et lentilles tièdes à la moutarde",
+  "gratinpates": {
+   "id": "gratinpates",
+   "n": "Gratin de pâtes jambon et fromage",
+   "a": "Four",
+   "t": 15,
+   "tt": 35,
+   "b": 4,
+   "r": 1,
+   "g": [
+    "pates",
+    "porc"
+   ],
+   "i": [
+    "400|g|coquillettes|E",
+    "4|tranches|jambon blanc|V",
+    "25|cl|crème fraîche|C",
+    "150|g|emmental râpé|C",
+    "2||œufs|C",
+    "1|pincée|muscade|X"
+   ],
+   "e": [
+    "Préchauffer le four SMEG à 200 °C.",
+    "Cuire les coquillettes 2 min de moins que le paquet.",
+    "Mélanger pâtes, jambon en dés, crème, œufs, muscade et la moitié du fromage.",
+    "Verser dans un plat, couvrir du reste de fromage, enfourner 20 min."
+   ],
+   "x": "Se prépare en avance et se réchauffe parfaitement au micro-ondes.",
+   "w": 0,
+   "type": "plat"
+  },
+  "hachis": {
+   "id": "hachis",
+   "n": "Hachis parmentier",
+   "a": "Four",
+   "t": 25,
+   "tt": 55,
+   "b": 4,
+   "w": 1,
+   "r": 1,
+   "g": [
+    "boeuf"
+   ],
+   "i": [
+    "500|g|bœuf haché|V",
+    "1|kg|pommes de terre|L",
+    "2||oignon|L",
+    "2|gousses|ail|L",
+    "20|cl|lait|C",
+    "40|g|beurre|C",
+    "80|g|emmental râpé|C"
+   ],
+   "e": [
+    "Cuire les pommes de terre au Cookeo sous pression 8 min, préparer la purée avec lait et beurre.",
+    "Faire revenir oignons, ail et viande 8 min, assaisonner.",
+    "Plat : viande puis purée, fromage dessus.",
+    "Four 200 °C 20 min."
+   ],
+   "x": "Une version canard : remplacer le bœuf par 4 cuisses de canard confit effilochées.",
+   "type": "plat"
+  },
+  "hachiscourge": {
+   "id": "hachiscourge",
+   "n": "Gratin de courge, pommes de terre et chèvre",
+   "a": "Four",
+   "t": 15,
+   "tt": 45,
+   "b": 4,
+   "r": 1,
+   "w": 0,
+   "g": [
+    "vege"
+   ],
+   "type": "plat",
+   "i": [
+    "800|g|courge butternut|L",
+    "500|g|pommes de terre|L",
+    "150|g|bûche de chèvre|C",
+    "20|cl|crème fraîche|C",
+    "1|c. à c.|thym|X"
+   ],
+   "e": [
+    "Cuire courge et pommes de terre en cubes au Cookeo sous pression 6 min.",
+    "Mettre dans un plat, crème, thym, chèvre en rondelles.",
+    "Four 200 °C 25 min."
+   ],
+   "x": "Un gratin végétarien qui se réchauffe très bien."
+  },
+  "lasagnes": {
+   "id": "lasagnes",
+   "n": "Lasagnes à la bolognaise",
+   "a": "Four",
+   "t": 30,
+   "tt": 75,
+   "b": 6,
+   "w": 1,
+   "r": 1,
+   "g": [
+    "pates",
+    "boeuf"
+   ],
+   "i": [
+    "600|g|bœuf haché|V",
+    "1||oignon|L",
+    "1||carotte|L",
+    "800|g|tomates concassées (boîte)|E",
+    "12||feuilles de lasagnes|E",
+    "50|cl|lait|C",
+    "40|g|beurre|C",
+    "40|g|farine|X",
+    "150|g|mozzarella râpée|C",
+    "50|g|parmesan|C"
+   ],
+   "e": [
+    "Bolognaise : comme la recette Cookeo, cuisson sous pression 10 min.",
+    "Béchamel : faire fondre le beurre, ajouter la farine, puis le lait en fouettant jusqu'à épaississement.",
+    "Alterner dans un plat : sauce, lasagnes, béchamel. Finir par béchamel et fromages.",
+    "Four SMEG 180 °C pendant 35 min."
+   ],
+   "x": "Faites-en un grand plat : une moitié se congèle pour un soir pressé.",
+   "type": "plat"
+  },
+  "macaroni": {
+   "id": "macaroni",
+   "n": "Macaroni and cheese au Cookeo",
    "a": "Cookeo",
    "t": 10,
+   "tt": 15,
+   "b": 4,
+   "r": 1,
+   "w": 0,
+   "g": [
+    "pates",
+    "vege"
+   ],
+   "type": "plat",
+   "i": [
+    "400|g|macaroni|E",
+    "30|cl|lait|C",
+    "150|g|cheddar râpé|C",
+    "50|g|emmental râpé|C",
+    "1|c. à c.|moutarde|X"
+   ],
+   "e": [
+    "Mettre les macaroni avec 60 cl d'eau et une pincée de sel. Cuisson sous pression 4 min.",
+    "Dépressuriser, ajouter lait, moutarde et fromages, mode Dorer 2 min en remuant.",
+    "Couvercle Crisp 4 min pour gratiner (facultatif)."
+   ],
+   "x": "Ajoutez des dés de jambon ou des lardons pour une version complète."
+  },
+  "nouillessautees": {
+   "id": "nouillessautees",
+   "n": "Nouilles sautées au poulet et légumes",
+   "a": "Plaque gaz",
+   "t": 20,
    "tt": 20,
    "b": 3,
    "r": 1,
    "w": 0,
    "g": [
-    "gesier"
+    "volaille"
    ],
    "type": "plat",
    "i": [
-    "250|g|gésiers de canard confits|V",
-    "250|g|lentilles vertes|E",
-    "1||carotte|L",
-    "1||échalote|L",
-    "1|c. à s.|moutarde|X",
-    "2|c. à s.|vinaigre|X"
+    "250|g|nouilles aux œufs|E",
+    "350|g|blancs de poulet|V",
+    "1||poivron|L",
+    "2||carottes|L",
+    "150|g|pousses de soja|L",
+    "3|c. à s.|sauce soja|X",
+    "1|c. à s.|sauce huître|E"
    ],
    "e": [
-    "Lentilles et carotte en dés au Cookeo avec 60 cl d'eau, cuisson sous pression 10 min.",
-    "Dorer les gésiers émincés 5 min.",
-    "Vinaigrette moutarde-échalote, mélanger le tout tiède."
+    "Cuire les nouilles, les égoutter.",
+    "Saisir le poulet en lanières 4 min à feu vif.",
+    "Ajouter les légumes en julienne 4 min, puis le soja.",
+    "Ajouter nouilles et sauces, sauter 2 min."
    ],
-   "x": "Les lentilles se gardent très bien pour le surlendemain."
-  },
-  "kefta": {
-   "id": "kefta",
-   "n": "Keftas de bœuf à l'airfryer, semoule et yaourt",
-   "a": "Airfryer",
-   "t": 20,
-   "tt": 25,
-   "b": 3,
-   "r": 1,
-   "w": 0,
-   "g": [
-    "boeuf"
-   ],
-   "type": "plat",
-   "i": [
-    "500|g|bœuf haché|V",
-    "1||oignon|L",
-    "1|bouquet|coriandre|L",
-    "2|c. à c.|cumin|X",
-    "250|g|semoule|E",
-    "2||yaourts grecs|C",
-    "1||concombre|L"
-   ],
-   "e": [
-    "Mélanger viande, oignon râpé, coriandre, cumin, sel. Former des boudins.",
-    "Airfryer 200 °C 10 min.",
-    "Semoule : même volume d'eau bouillante salée, 5 min à couvert.",
-    "Sauce : yaourt, concombre râpé, sel."
-   ],
-   "x": "Les keftas se congèlent crues."
-  },
-  "pastabox": {
-   "id": "pastabox",
-   "n": "Pâtes thon, tomates et olives (puttanesca)",
-   "a": "Plaque gaz",
-   "t": 10,
-   "tt": 15,
-   "b": 3,
-   "r": 1,
-   "w": 0,
-   "g": [
-    "pates",
-    "poisson"
-   ],
-   "type": "plat",
-   "i": [
-    "300|g|spaghetti|E",
-    "2|boîtes|thon au naturel|E",
-    "400|g|tomates concassées (boîte)|E",
-    "60|g|olives noires|E",
-    "1|c. à s.|câpres|E",
-    "2|gousses|ail|L"
-   ],
-   "e": [
-    "Cuire les spaghetti.",
-    "Faire revenir l'ail, ajouter tomates, olives, câpres, 8 min.",
-    "Ajouter le thon émietté hors du feu, mélanger avec les pâtes."
-   ],
-   "x": "Tout vient du placard : parfait pour un soir sans frais."
+   "x": "Le grand brûleur du piano gaz fait toute la différence."
   },
   "pilons": {
    "id": "pilons",
@@ -650,6 +560,93 @@
    "w": 0,
    "type": "plat"
   },
+  "pizza": {
+   "id": "pizza",
+   "n": "Pizzas maison",
+   "a": "Four",
+   "t": 25,
+   "tt": 90,
+   "b": 2,
+   "w": 1,
+   "r": 0,
+   "g": [
+    "vege"
+   ],
+   "i": [
+    "500|g|farine T45|X",
+    "7|g|levure boulangère|E",
+    "200|g|coulis de tomate|E",
+    "2||mozzarella|C",
+    "100|g|jambon cru|V",
+    "100|g|champignons|L"
+   ],
+   "e": [
+    "Pâte au robot Magimix : farine, levure, 30 cl d'eau tiède, 1 c. à c. de sel, 2 c. à s. d'huile, pétrir 5 min.",
+    "Laisser lever 1 h.",
+    "Préchauffer le four SMEG au maximum avec la plaque dedans.",
+    "Étaler, garnir, cuire 8 à 10 min."
+   ],
+   "x": "Chacun garnit la sienne : un bon moment à deux.",
+   "type": "plat"
+  },
+  "poeleechine": {
+   "id": "poeleechine",
+   "n": "Sauté de porc aux pommes et cidre, riz",
+   "a": "Cookeo",
+   "t": 15,
+   "tt": 25,
+   "b": 4,
+   "r": 1,
+   "w": 0,
+   "g": [
+    "porc"
+   ],
+   "type": "plat",
+   "i": [
+    "700|g|sauté de porc|V",
+    "2||pommes|L",
+    "1||oignon|L",
+    "25|cl|cidre|E",
+    "10|cl|crème fraîche|C",
+    "300|g|riz|E"
+   ],
+   "e": [
+    "Mode Dorer : dorer le porc et l'oignon 5 min.",
+    "Ajouter les pommes en quartiers et le cidre. Cuisson sous pression 12 min.",
+    "Ajouter la crème. Servir avec le riz."
+   ],
+   "x": "Une recette normande toute douce."
+  },
+  "potaufeu": {
+   "id": "potaufeu",
+   "n": "Pot-au-feu au Cookeo",
+   "a": "Cookeo",
+   "t": 20,
+   "tt": 70,
+   "b": 4,
+   "w": 1,
+   "r": 1,
+   "g": [
+    "boeuf"
+   ],
+   "i": [
+    "1,2|kg|bœuf (macreuse, plat de côtes, jarret)|V",
+    "4||carotte|L",
+    "2||poireaux|L",
+    "1||navet|L",
+    "600|g|pommes de terre|L",
+    "1||oignon piqué de clous de girofle|L",
+    "1||bouquet garni|X",
+    "1|pot|cornichons et moutarde|E"
+   ],
+   "e": [
+    "Mettre la viande, l'oignon, le bouquet garni, sel, poivre et 1,5 L d'eau. Cuisson sous pression 35 min.",
+    "Ajouter les légumes en gros morceaux. Cuisson sous pression 12 min.",
+    "Servir avec moutarde, cornichons et gros sel."
+   ],
+   "x": "Le bouillon fait une soupe de vermicelles pour un autre soir.",
+   "type": "plat"
+  },
   "pouletbasquaise": {
    "id": "pouletbasquaise",
    "n": "Poulet basquaise et riz",
@@ -679,92 +676,6 @@
     "Servir avec le riz."
    ],
    "x": "Encore meilleur réchauffé."
-  },
-  "quiche": {
-   "id": "quiche",
-   "n": "Quiche lorraine et salade verte",
-   "a": "Four",
-   "t": 10,
-   "tt": 45,
-   "b": 4,
-   "r": 1,
-   "g": [
-    "porc"
-   ],
-   "i": [
-    "1||pâte brisée|C",
-    "200|g|lardons|V",
-    "4||œufs|C",
-    "25|cl|crème fraîche|C",
-    "15|cl|lait|C",
-    "100|g|gruyère râpé|C",
-    "1||salade verte|L"
-   ],
-   "e": [
-    "Préchauffer le four à 200 °C.",
-    "Dorer les lardons à sec.",
-    "Foncer le moule, répartir lardons et fromage.",
-    "Battre œufs, crème, lait, sel, poivre, verser. Enfourner 30 min."
-   ],
-   "x": "10 min de travail seulement : le four fait le reste.",
-   "w": 0,
-   "type": "plat"
-  },
-  "raclette": {
-   "id": "raclette",
-   "n": "Raclette au four (sans appareil)",
-   "a": "Four",
-   "t": 15,
-   "tt": 40,
-   "b": 2,
-   "r": 0,
-   "w": 1,
-   "g": [
-    "porc"
-   ],
-   "type": "plat",
-   "i": [
-    "300|g|fromage à raclette|C",
-    "800|g|pommes de terre|L",
-    "200|g|charcuterie assortie|V",
-    "1|bocal|cornichons|E"
-   ],
-   "e": [
-    "Cuire les pommes de terre au Cookeo sous pression 10 min.",
-    "Couper en deux, poser une tranche de fromage dessus.",
-    "Four 220 °C 10 min, servir avec la charcuterie."
-   ],
-   "x": "Le goût de la raclette, sans sortir l'appareil."
-  },
-  "risotto": {
-   "id": "risotto",
-   "n": "Risotto aux champignons",
-   "a": "Cookeo",
-   "t": 10,
-   "tt": 20,
-   "b": 4,
-   "r": 1,
-   "g": [
-    "vege"
-   ],
-   "i": [
-    "300|g|riz arborio|E",
-    "300|g|champignons de Paris|L",
-    "1||oignon|L",
-    "10|cl|vin blanc|E",
-    "1||cube de bouillon de légumes|X",
-    "60|g|parmesan|C",
-    "20|g|beurre|C"
-   ],
-   "e": [
-    "Mode Dorer : oignon émincé et champignons 3 min.",
-    "Ajouter le riz, le nacrer 1 min, déglacer au vin blanc.",
-    "Ajouter 75 cl d'eau et le cube. Cuisson sous pression 6 min.",
-    "Ajouter parmesan et beurre, mélanger vigoureusement."
-   ],
-   "x": "Ajoutez des lardons dorés pour une version plus gourmande.",
-   "w": 0,
-   "type": "plat"
   },
   "s-butternut": {
    "id": "s-butternut",
@@ -883,62 +794,6 @@
     "Répartir en boîtes : 2 parts par soir. Frigo pour les 4 premiers jours, congélateur pour la suite."
    ],
    "x": "Se garde 4 jours au frigo et 3 mois au congélateur. Réchauffer 3 min au micro-ondes ou à la casserole."
-  },
-  "saumonaf": {
-   "id": "saumonaf",
-   "n": "Pavés de saumon à l'airfryer, riz et brocolis",
-   "a": "Airfryer",
-   "t": 10,
-   "tt": 20,
-   "b": 2,
-   "r": 0,
-   "g": [
-    "poisson"
-   ],
-   "i": [
-    "2||pavés de saumon|P",
-    "300|g|brocoli|L",
-    "150|g|riz|E",
-    "1||citron|L",
-    "1|c. à s.|sauce soja|X",
-    "1|c. à c.|miel|X"
-   ],
-   "e": [
-    "Lancer le riz.",
-    "Badigeonner le saumon de soja et miel.",
-    "Airfryer 200 °C : brocoli huilé 5 min, puis ajouter le saumon 9 min.",
-    "Servir avec citron."
-   ],
-   "x": "Le saumon peut être surgelé : comptez 14 min.",
-   "w": 0,
-   "type": "plat"
-  },
-  "tortellini": {
-   "id": "tortellini",
-   "n": "Tortellini, crème de champignons et jambon",
-   "a": "Plaque gaz",
-   "t": 10,
-   "tt": 12,
-   "b": 2,
-   "r": 0,
-   "w": 0,
-   "g": [
-    "pates",
-    "porc"
-   ],
-   "type": "plat",
-   "i": [
-    "500|g|tortellini frais|C",
-    "200|g|champignons de Paris|L",
-    "2|tranches|jambon blanc|V",
-    "15|cl|crème fraîche|C"
-   ],
-   "e": [
-    "Cuire les tortellini selon le paquet.",
-    "Faire revenir les champignons émincés 5 min, ajouter le jambon en lanières et la crème.",
-    "Mélanger avec les tortellini."
-   ],
-   "x": "Très rapide pour un soir chargé."
   }
  },
  "courses": {
@@ -949,55 +804,31 @@
     "articles": [
      {
       "nom": "ail",
-      "quantite": "5 gousses"
-     },
-     {
-      "nom": "brocoli",
-      "quantite": "300 g"
-     },
-     {
-      "nom": "carotte",
-      "quantite": "2"
+      "quantite": "9 gousses"
      },
      {
       "nom": "carottes",
-      "quantite": "4"
+      "quantite": "7"
      },
      {
       "nom": "carottes",
-      "quantite": "1,25 kg"
-     },
-     {
-      "nom": "champignons de Paris",
-      "quantite": "425 g"
+      "quantite": "1200 g"
      },
      {
       "nom": "chou-fleur",
       "quantite": "2"
      },
      {
-      "nom": "citron",
-      "quantite": "1"
-     },
-     {
       "nom": "Clémentines (desserts)",
       "quantite": "9 fruits"
      },
      {
-      "nom": "concombre",
-      "quantite": "1"
-     },
-     {
       "nom": "courge butternut",
-      "quantite": "1 kg"
-     },
-     {
-      "nom": "courgette",
-      "quantite": "2"
+      "quantite": "2325 g"
      },
      {
       "nom": "courgettes",
-      "quantite": "3"
+      "quantite": "4"
      },
      {
       "nom": "gingembre frais",
@@ -1009,14 +840,14 @@
      },
      {
       "nom": "oignon",
-      "quantite": "10"
+      "quantite": "9"
+     },
+     {
+      "nom": "oignon piqué de clous de girofle",
+      "quantite": "1"
      },
      {
       "nom": "oignon rouge",
-      "quantite": "3"
-     },
-     {
-      "nom": "patates douces",
       "quantite": "2"
      },
      {
@@ -1024,32 +855,28 @@
       "quantite": "1"
      },
      {
-      "nom": "poivron",
-      "quantite": "2"
+      "nom": "poireaux",
+      "quantite": "1"
      },
      {
       "nom": "poivrons",
+      "quantite": "7"
+     },
+     {
+      "nom": "pommes",
       "quantite": "2"
      },
      {
       "nom": "pommes de terre",
-      "quantite": "1700 g"
+      "quantite": "1550 g"
      },
      {
       "nom": "pommes de terre",
       "quantite": "4"
      },
      {
-      "nom": "salade verte",
-      "quantite": "2"
-     },
-     {
-      "nom": "tomate",
-      "quantite": "1"
-     },
-     {
-      "nom": "échalote",
-      "quantite": "1"
+      "nom": "pousses de soja",
+      "quantite": "200 g"
      }
     ]
    },
@@ -1058,66 +885,40 @@
     "code": "V",
     "articles": [
      {
+      "nom": "blancs de poulet",
+      "quantite": "465 g"
+     },
+     {
+      "nom": "bœuf (macreuse, plat de côtes, jarret)",
+      "quantite": "600 g"
+     },
+     {
       "nom": "bœuf haché",
-      "quantite": "875 g"
-     },
-     {
-      "nom": "bœuf haché 5 %",
-      "quantite": "375 g"
-     },
-     {
-      "nom": "charcuterie assortie",
-      "quantite": "200 g"
-     },
-     {
-      "nom": "chipolatas",
-      "quantite": "3"
+      "quantite": "450 g"
      },
      {
       "nom": "cuisses de poulet",
-      "quantite": "5"
-     },
-     {
-      "nom": "gésiers de canard confits",
-      "quantite": "250 g"
+      "quantite": "6"
      },
      {
       "nom": "jambon blanc",
-      "quantite": "2 tranches"
+      "quantite": "4 tranches"
      },
      {
-      "nom": "lardons",
+      "nom": "jambon cru",
       "quantite": "100 g"
      },
      {
       "nom": "pilons de poulet",
-      "quantite": "9"
+      "quantite": "12"
      },
      {
-      "nom": "poitrine fumée",
-      "quantite": "2 tranches"
+      "nom": "saucisses de Toulouse",
+      "quantite": "6"
      },
      {
-      "nom": "saucisses de Montbéliard",
-      "quantite": "1"
-     },
-     {
-      "nom": "saucisses de Strasbourg",
-      "quantite": "2"
-     },
-     {
-      "nom": "steaks hachés 15 %",
-      "quantite": "2"
-     }
-    ]
-   },
-   {
-    "rayon": "Poissonnerie",
-    "code": "P",
-    "articles": [
-     {
-      "nom": "pavés de saumon",
-      "quantite": "2"
+      "nom": "sauté de porc",
+      "quantite": "700 g"
      }
     ]
    },
@@ -1127,63 +928,47 @@
     "articles": [
      {
       "nom": "beurre",
-      "quantite": "15 g"
+      "quantite": "35 g"
      },
      {
-      "nom": "cheddar",
-      "quantite": "2 tranches"
+      "nom": "bûche de chèvre",
+      "quantite": "225 g"
      },
      {
-      "nom": "choucroute crue",
-      "quantite": "0,5 kg"
+      "nom": "cheddar râpé",
+      "quantite": "150 g"
      },
      {
       "nom": "crème fraîche",
-      "quantite": "40 cl"
+      "quantite": "800 ml"
      },
      {
       "nom": "crème liquide",
-      "quantite": "25 cl"
+      "quantite": "250 ml"
      },
      {
       "nom": "Danette au chocolat (desserts)",
       "quantite": "9 pots"
      },
      {
-      "nom": "fromage à raclette",
-      "quantite": "300 g"
-     },
-     {
-      "nom": "gruyère râpé",
-      "quantite": "50 g"
+      "nom": "emmental râpé",
+      "quantite": "240 g"
      },
      {
       "nom": "lait",
-      "quantite": "7,5 cl"
+      "quantite": "565 ml"
+     },
+     {
+      "nom": "mozzarella râpée",
+      "quantite": "50 g"
      },
      {
       "nom": "parmesan",
-      "quantite": "180 g"
-     },
-     {
-      "nom": "pâte brisée",
-      "quantite": "1"
-     },
-     {
-      "nom": "tortellini frais",
-      "quantite": "500 g"
+      "quantite": "165 g"
      },
      {
       "nom": "Yaourts aux fruits (desserts)",
       "quantite": "14 pots"
-     },
-     {
-      "nom": "yaourts grecs",
-      "quantite": "2"
-     },
-     {
-      "nom": "œuf",
-      "quantite": "1"
      },
      {
       "nom": "œufs",
@@ -1196,35 +981,31 @@
     "code": "E",
     "articles": [
      {
-      "nom": "chapelure",
-      "quantite": "30 g"
+      "nom": "cidre",
+      "quantite": "250 ml"
      },
      {
       "nom": "Compotes en pot (desserts)",
       "quantite": "14 pots"
      },
      {
-      "nom": "concentré de tomate",
-      "quantite": "1,5 c. à s."
+      "nom": "coquillettes",
+      "quantite": "400 g"
      },
      {
-      "nom": "cornichons",
-      "quantite": "1 bocal"
+      "nom": "cornichons et moutarde",
+      "quantite": "1 pot"
      },
      {
       "nom": "coulis de tomate",
-      "quantite": "525 g"
+      "quantite": "200 g"
      },
      {
-      "nom": "câpres",
-      "quantite": "0,75 c. à s."
+      "nom": "feuilles de lasagnes",
+      "quantite": "4"
      },
      {
       "nom": "haricots blancs",
-      "quantite": "1 boîte"
-     },
-     {
-      "nom": "haricots rouges",
       "quantite": "1 boîte"
      },
      {
@@ -1233,83 +1014,43 @@
      },
      {
       "nom": "lentilles corail",
-      "quantite": "225 g"
+      "quantite": "450 g"
      },
      {
-      "nom": "lentilles vertes",
-      "quantite": "250 g"
+      "nom": "levure boulangère",
+      "quantite": "7 g"
      },
      {
-      "nom": "maïs (boîte)",
-      "quantite": "110 g"
+      "nom": "macaroni",
+      "quantite": "400 g"
      },
      {
-      "nom": "olives noires",
-      "quantite": "40 g"
+      "nom": "nouilles aux œufs",
+      "quantite": "335 g"
+     },
+     {
+      "nom": "penne",
+      "quantite": "600 g"
      },
      {
       "nom": "petites pâtes (coquillettes, plombs)",
       "quantite": "150 g"
      },
      {
-      "nom": "pois chiches",
-      "quantite": "1 boîte"
-     },
-     {
-      "nom": "pois chiches",
-      "quantite": "2 boîtes"
-     },
-     {
       "nom": "riz",
-      "quantite": "600 g"
-     },
-     {
-      "nom": "riz arborio",
-      "quantite": "225 g"
+      "quantite": "750 g"
      },
      {
       "nom": "riz basmati",
-      "quantite": "410 g"
+      "quantite": "375 g"
      },
      {
-      "nom": "semoule",
-      "quantite": "450 g"
-     },
-     {
-      "nom": "spaghetti",
-      "quantite": "875 g"
-     },
-     {
-      "nom": "thon au naturel",
-      "quantite": "2 boîtes"
+      "nom": "sauce huître",
+      "quantite": "1,25 c. à s."
      },
      {
       "nom": "tomates concassées (boîte)",
-      "quantite": "2465 g"
-     },
-     {
-      "nom": "vin blanc",
-      "quantite": "20 cl"
-     }
-    ]
-   },
-   {
-    "rayon": "Surgelés",
-    "code": "S",
-    "articles": [
-     {
-      "nom": "épinards hachés",
-      "quantite": "150 g"
-     }
-    ]
-   },
-   {
-    "rayon": "Boulangerie",
-    "code": "B",
-    "articles": [
-     {
-      "nom": "pains à burger",
-      "quantite": "2"
+      "quantite": "3065 g"
      }
     ]
    },
@@ -1319,14 +1060,10 @@
     "articles": [
      {
       "nom": "ail en poudre",
-      "quantite": "1,5 c. à c."
+      "quantite": "2 c. à c."
      },
      {
-      "nom": "baies de genièvre",
-      "quantite": "0,5 c. à c."
-     },
-     {
-      "nom": "cube de bouillon de légumes",
+      "nom": "bouquet garni",
       "quantite": "1"
      },
      {
@@ -1339,63 +1076,51 @@
      },
      {
       "nom": "cumin",
-      "quantite": "7 c. à c."
+      "quantite": "5 c. à c."
      },
      {
       "nom": "curcuma",
-      "quantite": "1,5 c. à c."
+      "quantite": "3 c. à c."
      },
      {
       "nom": "curry",
       "quantite": "2,5 c. à c."
      },
      {
-      "nom": "curry en poudre",
-      "quantite": "1,5 c. à s."
+      "nom": "farine",
+      "quantite": "15 g"
      },
      {
-      "nom": "herbes de Provence",
-      "quantite": "0,75 c. à c."
+      "nom": "farine T45",
+      "quantite": "500 g"
      },
      {
       "nom": "huile d'olive",
-      "quantite": "4,5 c. à s."
-     },
-     {
-      "nom": "miel",
-      "quantite": "1 c. à c."
+      "quantite": "4 c. à s."
      },
      {
       "nom": "moutarde",
-      "quantite": "1 c. à s."
+      "quantite": "1 c. à c."
      },
      {
       "nom": "muscade",
-      "quantite": "1 pincée"
+      "quantite": "2 pincée"
      },
      {
       "nom": "paprika",
-      "quantite": "1,5 c. à s."
-     },
-     {
-      "nom": "paprika fumé",
-      "quantite": "0,75 c. à c."
-     },
-     {
-      "nom": "piment d'Espelette",
-      "quantite": "0,75 c. à c."
-     },
-     {
-      "nom": "sauce soja",
-      "quantite": "1 c. à s."
-     },
-     {
-      "nom": "vinaigre",
       "quantite": "2 c. à s."
      },
      {
-      "nom": "épices à couscous (ras el hanout)",
-      "quantite": "1 c. à s."
+      "nom": "piment d'Espelette",
+      "quantite": "3 c. à c."
+     },
+     {
+      "nom": "sauce soja",
+      "quantite": "4 c. à s."
+     },
+     {
+      "nom": "thym",
+      "quantite": "1,5 c. à c."
      }
     ]
    }
@@ -1406,18 +1131,37 @@
     "code": "L",
     "articles": [
      {
-      "nom": "coriandre",
-      "quantite": "1 bouquet"
+      "nom": "basilic",
+      "quantite": "2 bouquet"
+     },
+     {
+      "nom": "champignons",
+      "quantite": "100 g"
+     }
+    ]
+   },
+   {
+    "rayon": "Crèmerie et fromages",
+    "code": "C",
+    "articles": [
+     {
+      "nom": "mozzarella",
+      "quantite": "2"
      }
     ]
    }
   ],
-  "complement_quand": "2027-01-13",
-  "panier": {
-   "date": "2026-12-16",
-   "articles": 82,
-   "total": "180,94 €",
-   "note": "Panier Leclerc Drive Ussel rempli par Claude. Remplacements : velouté de panais -> velouté de carottes (panais introuvable), merguez -> chipolatas, naans -> riz basmati. Gingembre frais introuvable : gingembre en poudre."
-  }
+  "complement_quand": "2027-01-13"
+ },
+ "suite": {
+  "prec": [
+   "gratinpates",
+   "nouillessautees"
+  ],
+  "reserve": [
+   "arrab",
+   "hachiscourge",
+   "gratinpates"
+  ]
  }
 }
